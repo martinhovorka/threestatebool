@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>
+<html xmlns='http://www.w3.org/1999/xhtml'>
+<head>
+<title>tsb_error_t</title>
+<meta name='robots' content='noindex,nofollow' />
+<meta name='generator' content='GLOBAL-6.6.11' />
+<meta http-equiv='Content-Style-Type' content='text/css' />
+<link rel='stylesheet' type='text/css' href='../style.css' />
+</head>
+<body>
+<pre>
+<span class='curline'><a href='../S/1.html#L330'>tsb_error_t</a>       330 ThreeStateBool.c tsb_boolean_t tsb_safeEq_f(const tsb_boolean_t in_a, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L336'>tsb_error_t</a>       336 ThreeStateBool.c tsb_boolean_t tsb_safeNot_f(const tsb_boolean_t in_a, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L342'>tsb_error_t</a>       342 ThreeStateBool.c tsb_boolean_t tsb_safeAnd_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L348'>tsb_error_t</a>       348 ThreeStateBool.c tsb_boolean_t tsb_safeNand_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L354'>tsb_error_t</a>       354 ThreeStateBool.c tsb_boolean_t tsb_safeOr_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L360'>tsb_error_t</a>       360 ThreeStateBool.c tsb_boolean_t tsb_safeNor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L366'>tsb_error_t</a>       366 ThreeStateBool.c tsb_boolean_t tsb_safeXor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/1.html#L372'>tsb_error_t</a>       372 ThreeStateBool.c tsb_boolean_t tsb_safeXnor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error)</span>
+<span class='curline'><a href='../S/2.html#L117'>tsb_error_t</a>       117 ThreeStateBool.h #define TSB_BOTH_OPERANDS_KNOWN_MASK_cm ((tsb_error_t)0x00)</span>
+<span class='curline'><a href='../S/2.html#L123'>tsb_error_t</a>       123 ThreeStateBool.h #define TSB_OPERAND_A_UNKNOWN_MASK_cm ((tsb_error_t)0xF0)</span>
+<span class='curline'><a href='../S/2.html#L129'>tsb_error_t</a>       129 ThreeStateBool.h #define TSB_OPERAND_B_UNKNOWN_MASK_cm ((tsb_error_t)0x0F)</span>
+<span class='curline'><a href='../S/2.html#L233'>tsb_error_t</a>       233 ThreeStateBool.h #define TSB_OPERAND_ERROR_fm(IN_ERROR) ((((((tsb_error_t)(IN_ERROR)) &amp; TSB_OPERAND_A_UNKNOWN_MASK_cm) | (((tsb_error_t)(IN_ERROR)) &amp; TSB_OPERAND_B_UNKNOWN_MASK_cm)) != 0) ? TSB_STDBOOL_TRUE_cm : TSB_STDBOOL_FALSE_cm)</span>
+<span class='curline'><a href='../S/2.html#L241'>tsb_error_t</a>       241 ThreeStateBool.h #define TSB_OPERAND_A_ERROR_fm(IN_ERROR) (((((tsb_error_t)(IN_ERROR)) &amp; TSB_OPERAND_A_UNKNOWN_MASK_cm) != 0) ? TSB_STDBOOL_TRUE_cm : TSB_STDBOOL_FALSE_cm)</span>
+<span class='curline'><a href='../S/2.html#L249'>tsb_error_t</a>       249 ThreeStateBool.h #define TSB_OPERAND_B_ERROR_fm(IN_ERROR) (((((tsb_error_t)(IN_ERROR)) &amp; TSB_OPERAND_B_UNKNOWN_MASK_cm) != 0) ? TSB_STDBOOL_TRUE_cm : TSB_STDBOOL_FALSE_cm)</span>
+<span class='curline'><a href='../S/2.html#L487'>tsb_error_t</a>       487 ThreeStateBool.h tsb_boolean_t tsb_safeEq_f(const tsb_boolean_t in_a, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L504'>tsb_error_t</a>       504 ThreeStateBool.h tsb_boolean_t tsb_safeNot_f(const tsb_boolean_t in_a, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L534'>tsb_error_t</a>       534 ThreeStateBool.h tsb_boolean_t tsb_safeAnd_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L564'>tsb_error_t</a>       564 ThreeStateBool.h tsb_boolean_t tsb_safeOr_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L594'>tsb_error_t</a>       594 ThreeStateBool.h tsb_boolean_t tsb_safeXor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L624'>tsb_error_t</a>       624 ThreeStateBool.h tsb_boolean_t tsb_safeNand_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L654'>tsb_error_t</a>       654 ThreeStateBool.h tsb_boolean_t tsb_safeNor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+<span class='curline'><a href='../S/2.html#L684'>tsb_error_t</a>       684 ThreeStateBool.h tsb_boolean_t tsb_safeXnor_f(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t* const out_error);</span>
+</pre>
+</body>
+</html>

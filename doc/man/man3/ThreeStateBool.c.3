@@ -1,0 +1,1548 @@
+.TH "src/ThreeStateBool.c" 3 "Version 1.0.0.1" "ThreeStateBool" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/ThreeStateBool.c
+.SH SYNOPSIS
+.br
+.PP
+\fC#include 'ThreeStateBool\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBTSB_AND_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic AND "
+.ti -1c
+.RI "#define \fBTSB_EQ_fm\fP(IN_A)"
+.br
+.RI "macro implementation of logic EQ "
+.ti -1c
+.RI "#define \fBTSB_NAND_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic NAND "
+.ti -1c
+.RI "#define \fBTSB_NOR_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic NOR "
+.ti -1c
+.RI "#define \fBTSB_NOT_fm\fP(IN_A)"
+.br
+.RI "macro implementation of logic NOT "
+.ti -1c
+.RI "#define \fBTSB_OR_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic OR "
+.ti -1c
+.RI "#define \fBTSB_SET_ERROR_A_fm\fP(IN_A,  OUT_ERROR)"
+.br
+.RI "macro implementation of setting of error masks for input parameter A "
+.ti -1c
+.RI "#define \fBTSB_SET_ERROR_AB_fm\fP(IN_A,  IN_B,  OUT_ERROR)"
+.br
+.RI "macro implementation of setting of error masks for input parameters A and B "
+.ti -1c
+.RI "#define \fBTSB_XNOR_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic XNOR "
+.ti -1c
+.RI "#define \fBTSB_XOR_fm\fP(IN_A,  IN_B)"
+.br
+.RI "macro implementation of logic XOR "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_and_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical AND of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_eq_f\fP (const tsb_boolean_t in_a)"
+.br
+.RI "Function returns input parameter A (normalized to 0xAA, 0, 0x55) "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_fromChar_f\fP (const char in_c)"
+.br
+.RI "function transforms character to tsb_boolean_t value "
+.ti -1c
+.RI "const \fBtsb_version_s\fP * \fBtsb_getVersion_f\fP (void)"
+.br
+.RI "function returns pointer to version structure "
+.ti -1c
+.RI "const char * \fBtsb_getVersionStr_f\fP (void)"
+.br
+.RI "returns pointer to version null-terminated version string "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_nand_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical NAND of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_nor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical NOR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_not_f\fP (const tsb_boolean_t in_a)"
+.br
+.RI "Function returns negation of input parameter A\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_or_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical OR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeAnd_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical AND of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeEq_f\fP (const tsb_boolean_t in_a, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function returns input parameter A (normalized to 0xAA, 0, 0x55) "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeNand_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical NAND of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeNor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical NOR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeNot_f\fP (const tsb_boolean_t in_a, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function returns negation of input parameter A\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeOr_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical OR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeXnor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical XNOR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_safeXor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+.br
+.RI "Function return logical XOR of input parameters A and B\&. "
+.ti -1c
+.RI "char \fBtsb_toChar_f\fP (const tsb_boolean_t in_a)"
+.br
+.RI "char representation of tsb_boolean_t "
+.ti -1c
+.RI "int \fBtsb_toStdBool_f\fP (const tsb_boolean_t in_a)"
+.br
+.RI "function transforms tsb_boolean_t to standard boolean representation "
+.ti -1c
+.RI "const char * \fBtsb_toString_f\fP (const tsb_boolean_t in_a)"
+.br
+.RI "string representation of tsb_boolean_t "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_xnor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical XNOR of input parameters A and B\&. "
+.ti -1c
+.RI "tsb_boolean_t \fBtsb_xor_f\fP (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+.br
+.RI "Function return logical XOR of input parameters A and B\&. "
+.in -1c
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define TSB_AND_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        return tsb_false_e; \\
+    case tsb_true_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_false_e; \\
+            case tsb_true_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    default: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of logic AND 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+103     { \\
+104     case tsb_false_e: \\
+105         return tsb_false_e; \\
+106     case tsb_true_e: \\
+107         switch (IN_B) \\
+108         { \\
+109             case tsb_false_e: \\
+110                 return tsb_false_e; \\
+111             case tsb_true_e: \\
+112                 return tsb_true_e; \\
+113             default: \\
+114                 return tsb_unknown_e; \\
+115         } \\
+116     default: \\
+117         switch (IN_B) \\
+118         { \\
+119             case tsb_false_e: \\
+120                 return tsb_false_e; \\
+121             default: \\
+122                 return tsb_unknown_e; \\
+123         } \\
+124     }
+.fi
+
+.SS "#define TSB_EQ_fm(IN_A)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        return tsb_false_e; \\
+    case tsb_true_e: \\
+        return tsb_true_e; \\
+    default: \\
+        return tsb_unknown_e; \\
+    }
+.fi
+
+.PP
+macro implementation of logic EQ 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+68     { \\
+69     case tsb_false_e: \\
+70         return tsb_false_e; \\
+71     case tsb_true_e: \\
+72         return tsb_true_e; \\
+73     default: \\
+74         return tsb_unknown_e; \\
+75     }
+.fi
+
+.SS "#define TSB_NAND_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        return tsb_true_e; \\
+    case tsb_true_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_true_e; \\
+            case tsb_true_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    default: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of logic NAND 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+135     { \\
+136     case tsb_false_e: \\
+137         return tsb_true_e; \\
+138     case tsb_true_e: \\
+139         switch (IN_B) \\
+140         { \\
+141             case tsb_false_e: \\
+142                 return tsb_true_e; \\
+143             case tsb_true_e: \\
+144                 return tsb_false_e; \\
+145             default: \\
+146                 return tsb_unknown_e; \\
+147         } \\
+148     default: \\
+149         switch (IN_B) \\
+150         { \\
+151             case tsb_false_e: \\
+152                 return tsb_true_e; \\
+153             default: \\
+154                 return tsb_unknown_e; \\
+155         } \\
+156     }
+.fi
+
+.SS "#define TSB_NOR_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_true_e; \\
+            case tsb_true_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    case tsb_true_e: \\
+        return tsb_false_e; \\
+    default: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_true_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of logic NOR 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+199     { \\
+200     case tsb_false_e: \\
+201         switch (IN_B) \\
+202         { \\
+203             case tsb_false_e: \\
+204                 return tsb_true_e; \\
+205             case tsb_true_e: \\
+206                 return tsb_false_e; \\
+207             default: \\
+208                 return tsb_unknown_e; \\
+209         } \\
+210     case tsb_true_e: \\
+211         return tsb_false_e; \\
+212     default: \\
+213         switch (IN_B) \\
+214         { \\
+215             case tsb_true_e: \\
+216                 return tsb_false_e; \\
+217             default: \\
+218                 return tsb_unknown_e; \\
+219         } \\
+220     }
+.fi
+
+.SS "#define TSB_NOT_fm(IN_A)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        return tsb_true_e; \\
+    case tsb_true_e: \\
+        return tsb_false_e; \\
+    default: \\
+        return tsb_unknown_e; \\
+    }
+.fi
+
+.PP
+macro implementation of logic NOT 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+85     { \\
+86     case tsb_false_e: \\
+87         return tsb_true_e; \\
+88     case tsb_true_e: \\
+89         return tsb_false_e; \\
+90     default: \\
+91         return tsb_unknown_e; \\
+92     }
+.fi
+
+.SS "#define TSB_OR_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_false_e; \\
+            case tsb_true_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    case tsb_true_e: \\
+        return tsb_true_e; \\
+    default: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_true_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of logic OR 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+167     { \\
+168     case tsb_false_e: \\
+169         switch (IN_B) \\
+170         { \\
+171             case tsb_false_e: \\
+172                 return tsb_false_e; \\
+173             case tsb_true_e: \\
+174                 return tsb_true_e; \\
+175             default: \\
+176                 return tsb_unknown_e; \\
+177         } \\
+178     case tsb_true_e: \\
+179         return tsb_true_e; \\
+180     default: \\
+181         switch (IN_B) \\
+182         { \\
+183             case tsb_true_e: \\
+184                 return tsb_true_e; \\
+185             default: \\
+186                 return tsb_unknown_e; \\
+187         } \\
+188     }
+.fi
+
+.SS "#define TSB_SET_ERROR_A_fm(IN_A, OUT_ERROR)"
+\fBValue:\fP.PP
+.nf
+    if (OUT_ERROR != ((void*)0)) \\
+    { \\
+        *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \\
+        if (TSB_IS_UNKNOWN_fm(IN_A)) \\
+        { \\
+            *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of setting of error masks for input parameter A 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIOUT_ERROR\fP pointer to output mask for signalling errors 
+.RE
+.PP
+.PP
+.nf
+52     { \\
+53         *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \\
+54         if (TSB_IS_UNKNOWN_fm(IN_A)) \\
+55         { \\
+56             *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \\
+57         } \\
+58     }
+.fi
+
+.SS "#define TSB_SET_ERROR_AB_fm(IN_A, IN_B, OUT_ERROR)"
+\fBValue:\fP.PP
+.nf
+    if (OUT_ERROR != ((void*)0)) \\
+    { \\
+        *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \\
+        if (TSB_IS_UNKNOWN_fm(IN_A)) \\
+        { \\
+            *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \\
+        } \\
+        if (TSB_IS_UNKNOWN_fm(IN_B)) \\
+        { \\
+            *OUT_ERROR |= TSB_OPERAND_B_UNKNOWN_MASK_cm; \\
+        } \\
+    }
+.fi
+
+.PP
+macro implementation of setting of error masks for input parameters A and B 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.br
+\fIOUT_ERROR\fP pointer to output mask for signalling errors 
+.RE
+.PP
+.PP
+.nf
+32     { \\
+33         *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \\
+34         if (TSB_IS_UNKNOWN_fm(IN_A)) \\
+35         { \\
+36             *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \\
+37         } \\
+38         if (TSB_IS_UNKNOWN_fm(IN_B)) \\
+39         { \\
+40             *OUT_ERROR |= TSB_OPERAND_B_UNKNOWN_MASK_cm; \\
+41         } \\
+42     }
+.fi
+
+.SS "#define TSB_XNOR_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_true_e; \\
+            case tsb_true_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    case tsb_true_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_false_e; \\
+            case tsb_true_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    default: \\
+        return tsb_unknown_e; \\
+    }
+.fi
+
+.PP
+macro implementation of logic XNOR 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+265     { \\
+266     case tsb_false_e: \\
+267         switch (IN_B) \\
+268         { \\
+269             case tsb_false_e: \\
+270                 return tsb_true_e; \\
+271             case tsb_true_e: \\
+272                 return tsb_false_e; \\
+273             default: \\
+274                 return tsb_unknown_e; \\
+275         } \\
+276     case tsb_true_e: \\
+277         switch (IN_B) \\
+278         { \\
+279             case tsb_false_e: \\
+280                 return tsb_false_e; \\
+281             case tsb_true_e: \\
+282                 return tsb_true_e; \\
+283             default: \\
+284                 return tsb_unknown_e; \\
+285         } \\
+286     default: \\
+287         return tsb_unknown_e; \\
+288     }
+.fi
+
+.SS "#define TSB_XOR_fm(IN_A, IN_B)"
+\fBValue:\fP.PP
+.nf
+    switch (IN_A) \\
+    { \\
+    case tsb_false_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_false_e; \\
+            case tsb_true_e: \\
+                return tsb_true_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    case tsb_true_e: \\
+        switch (IN_B) \\
+        { \\
+            case tsb_false_e: \\
+                return tsb_true_e; \\
+            case tsb_true_e: \\
+                return tsb_false_e; \\
+            default: \\
+                return tsb_unknown_e; \\
+        } \\
+    default: \\
+        return tsb_unknown_e; \\
+    }
+.fi
+
+.PP
+macro implementation of logic XOR 
+.PP
+\fBParameters\fP
+.RS 4
+\fIIN_A\fP input parameter A 
+.br
+\fIIN_B\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t as a resulting value for function 
+.RE
+.PP
+.PP
+.nf
+231     { \\
+232     case tsb_false_e: \\
+233         switch (IN_B) \\
+234         { \\
+235             case tsb_false_e: \\
+236                 return tsb_false_e; \\
+237             case tsb_true_e: \\
+238                 return tsb_true_e; \\
+239             default: \\
+240                 return tsb_unknown_e; \\
+241         } \\
+242     case tsb_true_e: \\
+243         switch (IN_B) \\
+244         { \\
+245             case tsb_false_e: \\
+246                 return tsb_true_e; \\
+247             case tsb_true_e: \\
+248                 return tsb_false_e; \\
+249             default: \\
+250                 return tsb_unknown_e; \\
+251         } \\
+252     default: \\
+253         return tsb_unknown_e; \\
+254     }
+.fi
+
+.SH "Function Documentation"
+.PP 
+.SS "tsb_boolean_t tsb_and_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical AND of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) AND B(f) -> RET(f)
+.PP
+A(f) AND B(u) -> RET(f)
+.PP
+A(f) AND B(t) -> RET(f)
+.PP
+A(u) AND B(f) -> RET(f)
+.PP
+A(u) AND B(u) -> RET(u)
+.PP
+A(u) AND B(t) -> RET(u)
+.PP
+A(t) AND B(f) -> RET(f)
+.PP
+A(t) AND B(u) -> RET(u)
+.PP
+A(t) AND B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+301 {
+302     TSB_AND_fm(in_a, in_b);
+303 }
+.fi
+
+.SS "tsb_boolean_t tsb_eq_f (const tsb_boolean_t in_a)"
+
+.PP
+Function returns input parameter A (normalized to 0xAA, 0, 0x55) Complies with truth table:
+.PP
+EQ A(f) -> RET(f)
+.PP
+EQ A(u) -> RET(u)
+.PP
+EQ A(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+291 {
+292     TSB_EQ_fm(in_a);
+293 }
+.fi
+
+.SS "tsb_boolean_t tsb_fromChar_f (const char in_c)"
+
+.PP
+function transforms character to tsb_boolean_t value if character is 't', function returns tsb_true_e/TSB_TRUE_cm if character is 'f', function returns tsb_false_e/TSB_FALSE_cm in all other case function returns tsb_unknown_e/TSB_UNKNOWN_cm
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_c\fP input character 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t tsb_true_e/TSB_TRUE_cm; tsb_false_e/TSB_FALSE_cm; tsb_unknown_e/TSB_UNKNOWN_cm 
+.RE
+.PP
+.PP
+.nf
+428 {
+429     switch (in_c)
+430     {
+431         case TSB_CHAR_FALSE_cm:
+432             return tsb_false_e;
+433 
+434         case TSB_CHAR_TRUE_cm:
+435             return tsb_true_e;
+436 
+437         default:
+438             return tsb_unknown_e;
+439     }
+440 }
+.fi
+
+.PP
+References \fBtsb_false_e\fP, \fBtsb_true_e\fP, and \fBtsb_unknown_e\fP\&.
+.SS "const \fBtsb_version_s\fP * tsb_getVersion_f (void)"
+
+.PP
+function returns pointer to version structure 
+.PP
+\fBReturns\fP
+.RS 4
+const tsb_version_s* pointer to version structure; pointer is always non-null 
+.RE
+.PP
+.PP
+.nf
+443 {
+444     static const tsb_version_s version = TSB_VERSION_INITIALIZER_cm;
+445     return &version;
+446 }
+.fi
+
+.SS "const char * tsb_getVersionStr_f (void)"
+
+.PP
+returns pointer to version null-terminated version string 
+.PP
+\fBReturns\fP
+.RS 4
+const char* pointer to version string; pointer is always non-null 
+.RE
+.PP
+.PP
+.nf
+449 {
+450     static const char* version = TSB_VERSION_STRING_cm;
+451     return version;
+452 }
+.fi
+
+.SS "tsb_boolean_t tsb_nand_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical NAND of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) NAND B(f) -> RET(t)
+.PP
+A(f) NAND B(u) -> RET(t)
+.PP
+A(f) NAND B(t) -> RET(t)
+.PP
+A(u) NAND B(f) -> RET(t)
+.PP
+A(u) NAND B(u) -> RET(u)
+.PP
+A(u) NAND B(t) -> RET(u)
+.PP
+A(t) NAND B(f) -> RET(t)
+.PP
+A(t) NAND B(u) -> RET(u)
+.PP
+A(t) NAND B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+306 {
+307     TSB_NAND_fm(in_a, in_b);
+308 }
+.fi
+
+.SS "tsb_boolean_t tsb_nor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical NOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) NOR B(f) -> RET(t)
+.PP
+A(f) NOR B(u) -> RET(u)
+.PP
+A(f) NOR B(t) -> RET(f)
+.PP
+A(u) NOR B(f) -> RET(u)
+.PP
+A(u) NOR B(u) -> RET(u)
+.PP
+A(u) NOR B(t) -> RET(f)
+.PP
+A(t) NOR B(f) -> RET(f)
+.PP
+A(t) NOR B(u) -> RET(f)
+.PP
+A(t) NOR B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+316 {
+317     TSB_NOR_fm(in_a, in_b);
+318 }
+.fi
+
+.SS "tsb_boolean_t tsb_not_f (const tsb_boolean_t in_a)"
+
+.PP
+Function returns negation of input parameter A\&. Complies with truth table:
+.PP
+NOT A(f) -> RET(t)
+.PP
+NOT A(u) -> RET(u)
+.PP
+NOT A(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+296 {
+297     TSB_NOT_fm(in_a);
+298 }
+.fi
+
+.SS "tsb_boolean_t tsb_or_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical OR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) OR B(f) -> RET(f)
+.PP
+A(f) OR B(u) -> RET(u)
+.PP
+A(f) OR B(t) -> RET(t)
+.PP
+A(u) OR B(f) -> RET(u)
+.PP
+A(u) OR B(u) -> RET(u)
+.PP
+A(u) OR B(t) -> RET(t)
+.PP
+A(t) OR B(f) -> RET(t)
+.PP
+A(t) OR B(u) -> RET(t)
+.PP
+A(t) OR B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+311 {
+312     TSB_OR_fm(in_a, in_b);
+313 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeAnd_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical AND of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) AND B(f) -> RET(f)
+.PP
+A(f) AND B(u) -> RET(f)
+.PP
+A(f) AND B(t) -> RET(f)
+.PP
+A(u) AND B(f) -> RET(f)
+.PP
+A(u) AND B(u) -> RET(u)
+.PP
+A(u) AND B(t) -> RET(u)
+.PP
+A(t) AND B(f) -> RET(f)
+.PP
+A(t) AND B(u) -> RET(u)
+.PP
+A(t) AND B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+343 {
+344     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+345     TSB_AND_fm(in_a, in_b);
+346 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeEq_f (const tsb_boolean_t in_a, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function returns input parameter A (normalized to 0xAA, 0, 0x55) Complies with truth table:
+.PP
+EQ A(f) -> RET(f)
+.PP
+EQ A(u) -> RET(u)
+.PP
+EQ A(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+331 {
+332     TSB_SET_ERROR_A_fm(in_a, out_error);
+333     TSB_EQ_fm(in_a);
+334 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeNand_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical NAND of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) NAND B(f) -> RET(t)
+.PP
+A(f) NAND B(u) -> RET(t)
+.PP
+A(f) NAND B(t) -> RET(t)
+.PP
+A(u) NAND B(f) -> RET(t)
+.PP
+A(u) NAND B(u) -> RET(u)
+.PP
+A(u) NAND B(t) -> RET(u)
+.PP
+A(t) NAND B(f) -> RET(t)
+.PP
+A(t) NAND B(u) -> RET(u)
+.PP
+A(t) NAND B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+349 {
+350     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+351     TSB_NAND_fm(in_a, in_b);
+352 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeNor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical NOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) NOR B(f) -> RET(t)
+.PP
+A(f) NOR B(u) -> RET(u)
+.PP
+A(f) NOR B(t) -> RET(f)
+.PP
+A(u) NOR B(f) -> RET(u)
+.PP
+A(u) NOR B(u) -> RET(u)
+.PP
+A(u) NOR B(t) -> RET(f)
+.PP
+A(t) NOR B(f) -> RET(f)
+.PP
+A(t) NOR B(u) -> RET(f)
+.PP
+A(t) NOR B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+361 {
+362     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+363     TSB_NOR_fm(in_a, in_b);
+364 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeNot_f (const tsb_boolean_t in_a, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function returns negation of input parameter A\&. Complies with truth table:
+.PP
+NOT A(f) -> RET(t)
+.PP
+NOT A(u) -> RET(u)
+.PP
+NOT A(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+337 {
+338     TSB_SET_ERROR_A_fm(in_a, out_error);
+339     TSB_NOT_fm(in_a);
+340 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeOr_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical OR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) OR B(f) -> RET(f)
+.PP
+A(f) OR B(u) -> RET(u)
+.PP
+A(f) OR B(t) -> RET(t)
+.PP
+A(u) OR B(f) -> RET(u)
+.PP
+A(u) OR B(u) -> RET(u)
+.PP
+A(u) OR B(t) -> RET(t)
+.PP
+A(t) OR B(f) -> RET(t)
+.PP
+A(t) OR B(u) -> RET(t)
+.PP
+A(t) OR B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+355 {
+356     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+357     TSB_OR_fm(in_a, in_b);
+358 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeXnor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical XNOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) XNOR B(f) -> RET(t)
+.PP
+A(f) XNOR B(u) -> RET(u)
+.PP
+A(f) XNOR B(t) -> RET(f)
+.PP
+A(u) XNOR B(f) -> RET(u)
+.PP
+A(u) XNOR B(u) -> RET(u)
+.PP
+A(u) XNOR B(t) -> RET(u)
+.PP
+A(t) XNOR B(f) -> RET(f)
+.PP
+A(t) XNOR B(u) -> RET(u)
+.PP
+A(t) XNOR B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+373 {
+374     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+375     TSB_XNOR_fm(in_a, in_b);
+376 }
+.fi
+
+.SS "tsb_boolean_t tsb_safeXor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, \fBtsb_error_t\fP *const out_error)"
+
+.PP
+Function return logical XOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) XOR B(f) -> RET(f)
+.PP
+A(f) XOR B(u) -> RET(u)
+.PP
+A(f) XOR B(t) -> RET(t)
+.PP
+A(u) XOR B(f) -> RET(u)
+.PP
+A(u) XOR B(u) -> RET(u)
+.PP
+A(u) XOR B(t) -> RET(u)
+.PP
+A(t) XOR B(f) -> RET(t)
+.PP
+A(t) XOR B(u) -> RET(u)
+.PP
+A(t) XOR B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.br
+\fIout_error\fP parameter error mask 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+367 {
+368     TSB_SET_ERROR_AB_fm(in_a, in_b, out_error);
+369     TSB_XOR_fm(in_a, in_b);
+370 }
+.fi
+
+.SS "char tsb_toChar_f (const tsb_boolean_t in_a)"
+
+.PP
+char representation of tsb_boolean_t if in_a is tsb_true_e/TSB_TRUE_cm function returns char 't' if in_a is tsb_false_e/TSB_FALSE_cm function returns returns char 'f' if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns char 'u'
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+char printable character 
+.RE
+.PP
+.PP
+.nf
+413 {
+414     switch (in_a)
+415     {
+416         case tsb_false_e:
+417             return TSB_CHAR_FALSE_cm;
+418 
+419         case tsb_true_e:
+420             return TSB_CHAR_TRUE_cm;
+421 
+422         default:
+423             return TSB_CHAR_UNKNOWN_cm;
+424     }
+425 }
+.fi
+
+.PP
+References \fBtsb_false_e\fP, and \fBtsb_true_e\fP\&.
+.SS "int tsb_toStdBool_f (const tsb_boolean_t in_a)"
+
+.PP
+function transforms tsb_boolean_t to standard boolean representation if in_a is tsb_true_e/TSB_TRUE_cm function returns 1 if in_a is tsb_false_e/TSB_FALSE_cm function returns 0 if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns 0 if in_a is 0 or 1 if in_a is non-zero
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+int 0 as false; 1 as true 
+.RE
+.PP
+.PP
+.nf
+379 {
+380     switch (in_a)
+381     {
+382         case tsb_false_e:
+383             return TSB_STDBOOL_FALSE_cm;
+384 
+385         case tsb_true_e:
+386             return TSB_STDBOOL_TRUE_cm;
+387 
+388         default:
+389             return ((in_a == 0) ? TSB_STDBOOL_FALSE_cm : TSB_STDBOOL_TRUE_cm);
+390     }
+391 }
+.fi
+
+.PP
+References \fBtsb_false_e\fP, and \fBtsb_true_e\fP\&.
+.SS "const char * tsb_toString_f (const tsb_boolean_t in_a)"
+
+.PP
+string representation of tsb_boolean_t if in_a is tsb_true_e/TSB_TRUE_cm function returns string 'true' if in_a is tsb_false_e/TSB_FALSE_cm function returns returns string 'false' if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns 'unknown'
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+const char* pointer to string representing the value 
+.RE
+.PP
+.PP
+.nf
+394 {
+395     static const char* strTrue = TSB_STRING_TRUE_cm;
+396     static const char* strFalse = TSB_STRING_FALSE_cm;
+397     static const char* strUnknown = TSB_STRING_UNKNOWN_cm;
+398 
+399     switch (in_a)
+400     {
+401         case tsb_false_e:
+402             return strFalse;
+403 
+404         case tsb_true_e:
+405             return strTrue;
+406 
+407         default:
+408             return strUnknown;
+409     }
+410 }
+.fi
+
+.PP
+References \fBtsb_false_e\fP, and \fBtsb_true_e\fP\&.
+.SS "tsb_boolean_t tsb_xnor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical XNOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) XNOR B(f) -> RET(t)
+.PP
+A(f) XNOR B(u) -> RET(u)
+.PP
+A(f) XNOR B(t) -> RET(f)
+.PP
+A(u) XNOR B(f) -> RET(u)
+.PP
+A(u) XNOR B(u) -> RET(u)
+.PP
+A(u) XNOR B(t) -> RET(u)
+.PP
+A(t) XNOR B(f) -> RET(f)
+.PP
+A(t) XNOR B(u) -> RET(u)
+.PP
+A(t) XNOR B(t) -> RET(t)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+326 {
+327     TSB_XNOR_fm(in_a, in_b);
+328 }
+.fi
+
+.SS "tsb_boolean_t tsb_xor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)"
+
+.PP
+Function return logical XOR of input parameters A and B\&. Complies with truth table:
+.PP
+A(f) XOR B(f) -> RET(f)
+.PP
+A(f) XOR B(u) -> RET(u)
+.PP
+A(f) XOR B(t) -> RET(t)
+.PP
+A(u) XOR B(f) -> RET(u)
+.PP
+A(u) XOR B(u) -> RET(u)
+.PP
+A(u) XOR B(t) -> RET(u)
+.PP
+A(t) XOR B(f) -> RET(t)
+.PP
+A(t) XOR B(u) -> RET(u)
+.PP
+A(t) XOR B(t) -> RET(f)
+.PP
+\fBParameters\fP
+.RS 4
+\fIin_a\fP input parameter A 
+.br
+\fIin_b\fP input parameter B 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+tsb_boolean_t resulting safe-bool value as normalized value - i\&.e\&. 0x55 (true), 0xAA (false), 0x00 (unknown) 
+.RE
+.PP
+.PP
+.nf
+321 {
+322     TSB_XOR_fm(in_a, in_b);
+323 }
+.fi
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for ThreeStateBool from the source code\&.

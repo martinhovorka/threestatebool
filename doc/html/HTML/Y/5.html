@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>
+<html xmlns='http://www.w3.org/1999/xhtml'>
+<head>
+<title>OUT_ERROR</title>
+<meta name='robots' content='noindex,nofollow' />
+<meta name='generator' content='GLOBAL-6.6.11' />
+<meta http-equiv='Content-Style-Type' content='text/css' />
+<link rel='stylesheet' type='text/css' href='../style.css' />
+</head>
+<body>
+<pre>
+<span class='curline'><a href='../S/1.html#L30'>OUT_ERROR</a>          30 ThreeStateBool.c #define TSB_SET_ERROR_AB_fm(IN_A, IN_B, OUT_ERROR) \</span>
+<span class='curline'><a href='../S/1.html#L31'>OUT_ERROR</a>          31 ThreeStateBool.c     if (OUT_ERROR != ((void*)0)) \</span>
+<span class='curline'><a href='../S/1.html#L33'>OUT_ERROR</a>          33 ThreeStateBool.c         *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \</span>
+<span class='curline'><a href='../S/1.html#L36'>OUT_ERROR</a>          36 ThreeStateBool.c             *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \</span>
+<span class='curline'><a href='../S/1.html#L40'>OUT_ERROR</a>          40 ThreeStateBool.c             *OUT_ERROR |= TSB_OPERAND_B_UNKNOWN_MASK_cm; \</span>
+<span class='curline'><a href='../S/1.html#L50'>OUT_ERROR</a>          50 ThreeStateBool.c #define TSB_SET_ERROR_A_fm(IN_A, OUT_ERROR) \</span>
+<span class='curline'><a href='../S/1.html#L51'>OUT_ERROR</a>          51 ThreeStateBool.c     if (OUT_ERROR != ((void*)0)) \</span>
+<span class='curline'><a href='../S/1.html#L53'>OUT_ERROR</a>          53 ThreeStateBool.c         *OUT_ERROR = TSB_BOTH_OPERANDS_KNOWN_MASK_cm; \</span>
+<span class='curline'><a href='../S/1.html#L56'>OUT_ERROR</a>          56 ThreeStateBool.c             *OUT_ERROR |= TSB_OPERAND_A_UNKNOWN_MASK_cm; \</span>
+<span class='curline'><a href='../S/2.html#L811'>OUT_ERROR</a>         811 ThreeStateBool.h #define SEQ(IN_A, OUT_ERROR)           tsb_safeEq_f((IN_A), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L820'>OUT_ERROR</a>         820 ThreeStateBool.h #define SNOT(IN_A, OUT_ERROR)          tsb_safeNot_f((IN_A), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L830'>OUT_ERROR</a>         830 ThreeStateBool.h #define SAND(IN_A, IN_B, OUT_ERROR)    tsb_safeAnd_f((IN_A), (IN_B), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L840'>OUT_ERROR</a>         840 ThreeStateBool.h #define SOR(IN_A, IN_B, OUT_ERROR)     tsb_safeOr_f((IN_A), (IN_B), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L850'>OUT_ERROR</a>         850 ThreeStateBool.h #define SXOR(IN_A, IN_B, OUT_ERROR)    tsb_safeXor_f((IN_A), (IN_B), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L860'>OUT_ERROR</a>         860 ThreeStateBool.h #define SNAND(IN_A, IN_B, OUT_ERROR)   tsb_safeNand_f((IN_A), (IN_B), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L870'>OUT_ERROR</a>         870 ThreeStateBool.h #define SNOR(IN_A, IN_B, OUT_ERROR)    tsb_safeNor_f((IN_A), (IN_B), (OUT_ERROR))</span>
+<span class='curline'><a href='../S/2.html#L880'>OUT_ERROR</a>         880 ThreeStateBool.h #define SXNOR(IN_A, IN_B, OUT_ERROR)   tsb_safeXnor_f((IN_A), (IN_B), (OUT_ERROR))</span>
+</pre>
+</body>
+</html>

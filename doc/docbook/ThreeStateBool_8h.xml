@@ -1,0 +1,2798 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_ThreeStateBool_8h" xml:lang="en-US">
+<title>src/ThreeStateBool.h File Reference</title>
+<indexterm><primary>src/ThreeStateBool.h</primary></indexterm>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="ThreeStateBool_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Data Structures    </title>
+        <itemizedlist>
+            <listitem><para>struct <link linkend="_ThreeStateBool_8h_1structtsb__version__s">tsb_version_s</link></para>
+
+<para>canonical version description </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aded4c50dfd70d0edbdacc1257d9734eb">AND</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1ae61a22256cab61d42a577b3f82041bec">tsb_and_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_and_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1afea0da00e7204c858921d95b299d403e">EQ</link>(IN_A)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a62661c3a9fd7ac595f3fff079d3fd3be">tsb_eq_f</link>((IN_A))</para>
+
+<para>wrapper macro for tsb_eq_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a0f4196af9a901224f7649df96fc08463">NAND</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a7e7bcac406b1e1261361455cfba98427">tsb_nand_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_nand_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ad18546aed2bb495a50ad4d4e23a4e6fe">NOR</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1af804f1be522100603477f0c77c03ad0e">tsb_nor_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_nor_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aaa5aa453b468f3c54e8e0f4d9cf64f71">NOT</link>(IN_A)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a1cdf5d4c7c43a51b6513a9df06f89602">tsb_not_f</link>((IN_A))</para>
+
+<para>wrapper macro for tsb_not_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ae83b9e03bf60b1b83b1804ddd055e209">OR</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1aa400bfc44dac9d0ec19420006924e273">tsb_or_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_or_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a8cc2513433086facefc372e948ae0b4d">SAND</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1af40ec8e60e74c8d402dddee582798bad">tsb_safeAnd_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeAnd_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ae52cf40e743c9fb89b5d5b0223cbc9ce">SEQ</link>(IN_A,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a86e5e949a08ea2d2ff01c156f1eacd0e">tsb_safeEq_f</link>((IN_A), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeEq_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a7a4adcf32fba31458c5832317fdc47bf">SNAND</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1acccb6c928dc56cf2bb4aa06656f6bb25">tsb_safeNand_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeNand_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a196b1004c3e340ce10685d280f767700">SNOR</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a215ae705cbbd41772ec7e0b765b4ed7a">tsb_safeNor_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeNor_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1afa9a0c4432fabb47c3b6e708e2397498">SNOT</link>(IN_A,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a8c1a14147f3c5921f68cc78d85d59241">tsb_safeNot_f</link>((IN_A), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeNot_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aac1f7e450b2569d38ba41161067e95fe">SOR</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1aa0fa145c1ad7dd4585a438b863dbb03d">tsb_safeOr_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeOr_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a259c3ef841d16e63aac56c288fbd6396">SXNOR</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a22bb03f421d42ec59c1e66f03471882f">tsb_safeXnor_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeXnor_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a392164c66d8ed8f7db278a59e3846d6d">SXOR</link>(IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a2cadc3a5a5e804dfa08b69e606f7fd3d">tsb_safeXor_f</link>((IN_A), (IN_B), (OUT_ERROR))</para>
+
+<para>wrapper macro for tsb_safeXor_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a948a9140f38a1421614924a6466373e9">TSB_BASETYPE_MAX_cm</link>&#160;&#160;&#160;127</para>
+
+<para>base type maximum value </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aa2c032e2671757b06510d39b1d9070df">TSB_BASETYPE_MIN_cm</link>&#160;&#160;&#160;-128</para>
+
+<para>base type minimum value </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1acc0b4eeeace12946933441c65c2d9c92">TSB_BOTH_OPERANDS_KNOWN_MASK_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0x00)</para>
+
+<para>mask indicating that both operands are known </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929">TSB_CHAR_FALSE_cm</link>&#160;&#160;&#160;&apos;f&apos;</para>
+
+<para>representation of false value as character </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e">TSB_CHAR_TRUE_cm</link>&#160;&#160;&#160;&apos;t&apos;</para>
+
+<para>representation of true value as character </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a49ea7981401e68c38ed5517b241e13c5">TSB_CHAR_UNKNOWN_cm</link>&#160;&#160;&#160;&apos;u&apos;</para>
+
+<para>representation of unknown value as character </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(-86))</para>
+
+<para>false value; -86 decimal == 10101010b == 0xAA </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aab3bc7d0828fd79458752d143e12903b">TSB_IS_FALSE_fm</link>(IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is false; int 0 otherwise (true or unknown) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aca499f0a7669c349e8842427b2f6ac73">TSB_IS_NOT_FALSE_fm</link>(IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is true or unknown; int 0 otherwise (false) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a1f94799e9667bf19ae382019f289df1f">TSB_IS_NOT_TRUE_fm</link>(IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is false or unknown; int 0 otherwise (true) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ac8387bf0425aad593db63eefeeae618c">TSB_IS_NOT_UNKNOWN_fm</link>(IN_VALUE)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) || (((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>)) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is true or false; 0 otherwise (unknown) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a2e27307b1eb00ee669cbcbb9886f1c8c">TSB_IS_TRUE_fm</link>(IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is true; int 0 otherwise (false or unknown) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a3354437848948f3b34d227132b385c20">TSB_IS_UNKNOWN_fm</link>(IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) &amp;&amp; (((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if IN_VALUE is unknown; int 0 otherwise (true or false) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a53071d9f93a04464f8d2ec51e263ac28">TSB_OPERAND_A_ERROR_fm</link>(IN_ERROR)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc">TSB_OPERAND_A_UNKNOWN_MASK_cm</link>) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand A. </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc">TSB_OPERAND_A_UNKNOWN_MASK_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0xF0)</para>
+
+<para>mask indicating that first operand is unknown </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1ae7de3e63b9d2667b7888279413b2f046">TSB_OPERAND_B_ERROR_fm</link>(IN_ERROR)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193">TSB_OPERAND_B_UNKNOWN_MASK_cm</link>) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand B. </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193">TSB_OPERAND_B_UNKNOWN_MASK_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0x0F)</para>
+
+<para>mask indicating that second operand is unknown </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aa485f93f4102ac99bd9fffb1c8d8c7e6">TSB_OPERAND_ERROR_fm</link>(IN_ERROR)&#160;&#160;&#160;((((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc">TSB_OPERAND_A_UNKNOWN_MASK_cm</link>) | (((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193">TSB_OPERAND_B_UNKNOWN_MASK_cm</link>)) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand A or operand B. </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>&#160;&#160;&#160;((int)0)</para>
+
+<para>standard boolean value - false -&gt; 0 as &quot;int&quot; </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link>&#160;&#160;&#160;((int)1)</para>
+
+<para>standard boolean value - true -&gt; 1 as &quot;int&quot; </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a120f3d8be8ea91b22d36a72b14648663">TSB_STRING_FALSE_cm</link>&#160;&#160;&#160;&quot;false&quot;</para>
+
+<para>representation of false value as string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a8b55162690312ace4161581c74592725">TSB_STRING_TRUE_cm</link>&#160;&#160;&#160;&quot;true&quot;</para>
+
+<para>representation of true value as string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1aefbbd62b32fc0f95cc37978bc1f8a090">TSB_STRING_UNKNOWN_cm</link>&#160;&#160;&#160;&quot;unknown&quot;</para>
+
+<para>representation of unknown value as string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(85))</para>
+
+<para>true value; 85 decimal == 01010101b == 0x55 </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a042b2b6cfe533ab7e5fc2951001f1a27">TSB_UNKNOWN_cm</link>&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(0))</para>
+
+<para>unknown value; 0 == 00000000b == 0x00 </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a747884f5be92b0d908b2b3ad7fd8faeb">TSB_VERSION_INITIALIZER_cm</link>&#160;&#160;&#160;{1, 0, 0, 1}</para>
+
+<para>library version string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a4cb730daf41812d897af72268b53cd26">TSB_VERSION_STRING_cm</link>&#160;&#160;&#160;&quot;1.0.0.1&quot;</para>
+
+<para>library version string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a7741d6d90b66d8943ec276592edd704c">XNOR</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a10221f7ae8289ac55956d7c9fa5756e7">tsb_xnor_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_xnor_f </para>
+</listitem>
+            <listitem><para>#define <link linkend="_ThreeStateBool_8h_1a705f8a8bfd7900be760931ebc9c26990">XOR</link>(IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1ab8750411d5ba17184942993d7a24476f">tsb_xor_f</link>((IN_A), (IN_B))</para>
+
+<para>wrapper macro for tsb_xor_f </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef signed char <link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link></para>
+
+<para>base type for boolean value and error flags </para>
+</listitem>
+            <listitem><para>typedef <link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link> <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link></para>
+
+<para>byte-type to indicate operands are known or unknown </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Enumerations    </title>
+        <itemizedlist>
+            <listitem><para>enum <link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4">__attribute__</link> { <link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link> = ((tsb_baseType_t)(-86))
+, <link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4">tsb_unknown_e</link> = ((tsb_baseType_t)(0))
+, <link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link> = ((tsb_baseType_t)(85))
+ }</para>
+
+<para>enumeration definition for safe(three) state boolean </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1ae61a22256cab61d42a577b3f82041bec">tsb_and_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical AND of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a62661c3a9fd7ac595f3fff079d3fd3be">tsb_eq_f</link> (const tsb_boolean_t in_a)</para>
+
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a49ff7c9059104477af617bbf43158012">tsb_fromChar_f</link> (const char in_c)</para>
+
+<para>function transforms character to tsb_boolean_t value </para>
+</listitem>
+            <listitem><para>const <link linkend="_ThreeStateBool_8h_1structtsb__version__s">tsb_version_s</link> * <link linkend="_ThreeStateBool_8h_1ad0410a9df4c7b32a644f560e58b8b40a">tsb_getVersion_f</link> (void)</para>
+
+<para>function returns pointer to version structure </para>
+</listitem>
+            <listitem><para>const char * <link linkend="_ThreeStateBool_8h_1ae22fc8e6116326d595dfe512be544dd7">tsb_getVersionStr_f</link> (void)</para>
+
+<para>returns pointer to version null-terminated version string </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a7e7bcac406b1e1261361455cfba98427">tsb_nand_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical NAND of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1af804f1be522100603477f0c77c03ad0e">tsb_nor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical NOR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a1cdf5d4c7c43a51b6513a9df06f89602">tsb_not_f</link> (const tsb_boolean_t in_a)</para>
+
+<para>Function returns negation of input parameter A. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1aa400bfc44dac9d0ec19420006924e273">tsb_or_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical OR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1af40ec8e60e74c8d402dddee582798bad">tsb_safeAnd_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical AND of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a86e5e949a08ea2d2ff01c156f1eacd0e">tsb_safeEq_f</link> (const tsb_boolean_t in_a, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1acccb6c928dc56cf2bb4aa06656f6bb25">tsb_safeNand_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical NAND of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a215ae705cbbd41772ec7e0b765b4ed7a">tsb_safeNor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical NOR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a8c1a14147f3c5921f68cc78d85d59241">tsb_safeNot_f</link> (const tsb_boolean_t in_a, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function returns negation of input parameter A. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1aa0fa145c1ad7dd4585a438b863dbb03d">tsb_safeOr_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical OR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a22bb03f421d42ec59c1e66f03471882f">tsb_safeXnor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical XNOR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a2cadc3a5a5e804dfa08b69e606f7fd3d">tsb_safeXor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</para>
+
+<para>Function return logical XOR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>char <link linkend="_ThreeStateBool_8h_1a3fa3df774db40ea9cdd22d9f8dc6ed79">tsb_toChar_f</link> (const tsb_boolean_t in_a)</para>
+
+<para>char representation of tsb_boolean_t </para>
+</listitem>
+            <listitem><para>int <link linkend="_ThreeStateBool_8h_1a53e3d093136c3aa067d1a0e371f450e6">tsb_toStdBool_f</link> (const tsb_boolean_t in_a)</para>
+
+<para>function transforms tsb_boolean_t to standard boolean representation </para>
+</listitem>
+            <listitem><para>const char * <link linkend="_ThreeStateBool_8h_1a678f51e6a06c30a8c020162191cb2876">tsb_toString_f</link> (const tsb_boolean_t in_a)</para>
+
+<para>string representation of tsb_boolean_t </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1a10221f7ae8289ac55956d7c9fa5756e7">tsb_xnor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical XNOR of input parameters A and B. </para>
+</listitem>
+            <listitem><para>tsb_boolean_t <link linkend="_ThreeStateBool_8h_1ab8750411d5ba17184942993d7a24476f">tsb_xor_f</link> (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</para>
+
+<para>Function return logical XOR of input parameters A and B. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Data Structure Documentation</title>
+<indexterm><primary>tsb_version_s</primary></indexterm>
+<section>
+<title>struct tsb_version_s</title>
+
+<para>canonical version description </para>
+Collaboration diagram for tsb_version_s:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="structtsb__version__s__coll__graph.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<table frame="all">
+<title>Data Fields</title>
+    <tgroup cols="3" align="left" colsep="1" rowsep="1">
+      <colspec colname='c1'/>
+      <colspec colname='c2'/>
+      <colspec colname='c3'/>
+<tbody>
+<row><entry><anchor xml:id="_ThreeStateBool_8h_1ac8947941479c38403a09c14a60b03f01"/>int</entry><entry>major</entry><entry>
+<para>major release; no backwards compatibility </para>
+</entry></row>
+<row><entry><anchor xml:id="_ThreeStateBool_8h_1aec7b96885baf2e6f10efbdef9d935a0b"/>int</entry><entry>minor</entry><entry>
+<para>minor release; backward compatibility guaranteed </para>
+</entry></row>
+<row><entry><anchor xml:id="_ThreeStateBool_8h_1a48843924eb2b9ecec5a10291d3588966"/>int</entry><entry>patch</entry><entry>
+<para>fix of functionality; no functionality changed beside the fix </para>
+</entry></row>
+<row><entry><anchor xml:id="_ThreeStateBool_8h_1a6b42544b6b9bc54463c81e7290141ab4"/>int</entry><entry>revision</entry><entry>
+<para>no changes in core functionality </para>
+</entry></row>
+    </tbody>
+    </tgroup>
+</table>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_ThreeStateBool_8h_1aded4c50dfd70d0edbdacc1257d9734eb"/><section>
+    <title>AND</title>
+<indexterm><primary>AND</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>AND</secondary></indexterm>
+<para><computeroutput>#define AND( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1ae61a22256cab61d42a577b3f82041bec">tsb_and_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_and_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic AND applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1afea0da00e7204c858921d95b299d403e"/><section>
+    <title>EQ</title>
+<indexterm><primary>EQ</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>EQ</secondary></indexterm>
+<para><computeroutput>#define EQ( IN_A)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a62661c3a9fd7ac595f3fff079d3fd3be">tsb_eq_f</link>((IN_A))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_eq_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic EQ applied to A </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a0f4196af9a901224f7649df96fc08463"/><section>
+    <title>NAND</title>
+<indexterm><primary>NAND</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>NAND</secondary></indexterm>
+<para><computeroutput>#define NAND( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a7e7bcac406b1e1261361455cfba98427">tsb_nand_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_nand_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NAND applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ad18546aed2bb495a50ad4d4e23a4e6fe"/><section>
+    <title>NOR</title>
+<indexterm><primary>NOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>NOR</secondary></indexterm>
+<para><computeroutput>#define NOR( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1af804f1be522100603477f0c77c03ad0e">tsb_nor_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_nor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aaa5aa453b468f3c54e8e0f4d9cf64f71"/><section>
+    <title>NOT</title>
+<indexterm><primary>NOT</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>NOT</secondary></indexterm>
+<para><computeroutput>#define NOT( IN_A)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a1cdf5d4c7c43a51b6513a9df06f89602">tsb_not_f</link>((IN_A))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_not_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NOT applied to A </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ae83b9e03bf60b1b83b1804ddd055e209"/><section>
+    <title>OR</title>
+<indexterm><primary>OR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>OR</secondary></indexterm>
+<para><computeroutput>#define OR( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1aa400bfc44dac9d0ec19420006924e273">tsb_or_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_or_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic OR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a8cc2513433086facefc372e948ae0b4d"/><section>
+    <title>SAND</title>
+<indexterm><primary>SAND</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SAND</secondary></indexterm>
+<para><computeroutput>#define SAND( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1af40ec8e60e74c8d402dddee582798bad">tsb_safeAnd_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeAnd_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic AND applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ae52cf40e743c9fb89b5d5b0223cbc9ce"/><section>
+    <title>SEQ</title>
+<indexterm><primary>SEQ</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SEQ</secondary></indexterm>
+<para><computeroutput>#define SEQ( IN_A,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a86e5e949a08ea2d2ff01c156f1eacd0e">tsb_safeEq_f</link>((IN_A), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeEq_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NOT applied to A </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a7a4adcf32fba31458c5832317fdc47bf"/><section>
+    <title>SNAND</title>
+<indexterm><primary>SNAND</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SNAND</secondary></indexterm>
+<para><computeroutput>#define SNAND( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1acccb6c928dc56cf2bb4aa06656f6bb25">tsb_safeNand_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeNand_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NAND applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a196b1004c3e340ce10685d280f767700"/><section>
+    <title>SNOR</title>
+<indexterm><primary>SNOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SNOR</secondary></indexterm>
+<para><computeroutput>#define SNOR( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a215ae705cbbd41772ec7e0b765b4ed7a">tsb_safeNor_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeNor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1afa9a0c4432fabb47c3b6e708e2397498"/><section>
+    <title>SNOT</title>
+<indexterm><primary>SNOT</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SNOT</secondary></indexterm>
+<para><computeroutput>#define SNOT( IN_A,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a8c1a14147f3c5921f68cc78d85d59241">tsb_safeNot_f</link>((IN_A), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeNot_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic NOT applied to A </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aac1f7e450b2569d38ba41161067e95fe"/><section>
+    <title>SOR</title>
+<indexterm><primary>SOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SOR</secondary></indexterm>
+<para><computeroutput>#define SOR( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1aa0fa145c1ad7dd4585a438b863dbb03d">tsb_safeOr_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeOr_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic OR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a259c3ef841d16e63aac56c288fbd6396"/><section>
+    <title>SXNOR</title>
+<indexterm><primary>SXNOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SXNOR</secondary></indexterm>
+<para><computeroutput>#define SXNOR( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a22bb03f421d42ec59c1e66f03471882f">tsb_safeXnor_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeXnor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic XNOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a392164c66d8ed8f7db278a59e3846d6d"/><section>
+    <title>SXOR</title>
+<indexterm><primary>SXOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>SXOR</secondary></indexterm>
+<para><computeroutput>#define SXOR( IN_A,  IN_B,  OUT_ERROR)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a2cadc3a5a5e804dfa08b69e606f7fd3d">tsb_safeXor_f</link>((IN_A), (IN_B), (OUT_ERROR))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_safeXor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>OUT_ERROR</entry><entry>
+<para>returned error mask to detect unknown values </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic XOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a948a9140f38a1421614924a6466373e9"/><section>
+    <title>TSB_BASETYPE_MAX_cm</title>
+<indexterm><primary>TSB_BASETYPE_MAX_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_BASETYPE_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_BASETYPE_MAX_cm&#160;&#160;&#160;127</computeroutput></para><para>
+
+<para>base type maximum value </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aa2c032e2671757b06510d39b1d9070df"/><section>
+    <title>TSB_BASETYPE_MIN_cm</title>
+<indexterm><primary>TSB_BASETYPE_MIN_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_BASETYPE_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_BASETYPE_MIN_cm&#160;&#160;&#160;-128</computeroutput></para><para>
+
+<para>base type minimum value </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1acc0b4eeeace12946933441c65c2d9c92"/><section>
+    <title>TSB_BOTH_OPERANDS_KNOWN_MASK_cm</title>
+<indexterm><primary>TSB_BOTH_OPERANDS_KNOWN_MASK_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_BOTH_OPERANDS_KNOWN_MASK_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_BOTH_OPERANDS_KNOWN_MASK_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0x00)</computeroutput></para><para>
+
+<para>mask indicating that both operands are known </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929"/><section>
+    <title>TSB_CHAR_FALSE_cm</title>
+<indexterm><primary>TSB_CHAR_FALSE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_CHAR_FALSE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_CHAR_FALSE_cm&#160;&#160;&#160;&apos;f&apos;</computeroutput></para><para>
+
+<para>representation of false value as character </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e"/><section>
+    <title>TSB_CHAR_TRUE_cm</title>
+<indexterm><primary>TSB_CHAR_TRUE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_CHAR_TRUE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_CHAR_TRUE_cm&#160;&#160;&#160;&apos;t&apos;</computeroutput></para><para>
+
+<para>representation of true value as character </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a49ea7981401e68c38ed5517b241e13c5"/><section>
+    <title>TSB_CHAR_UNKNOWN_cm</title>
+<indexterm><primary>TSB_CHAR_UNKNOWN_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_CHAR_UNKNOWN_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_CHAR_UNKNOWN_cm&#160;&#160;&#160;&apos;u&apos;</computeroutput></para><para>
+
+<para>representation of unknown value as character </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b"/><section>
+    <title>TSB_FALSE_cm</title>
+<indexterm><primary>TSB_FALSE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_FALSE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_FALSE_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(-86))</computeroutput></para><para>
+
+<para>false value; -86 decimal == 10101010b == 0xAA </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aab3bc7d0828fd79458752d143e12903b"/><section>
+    <title>TSB_IS_FALSE_fm</title>
+<indexterm><primary>TSB_IS_FALSE_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_FALSE_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_FALSE_fm( IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is false; int 0 otherwise (true or unknown) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aca499f0a7669c349e8842427b2f6ac73"/><section>
+    <title>TSB_IS_NOT_FALSE_fm</title>
+<indexterm><primary>TSB_IS_NOT_FALSE_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_NOT_FALSE_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_NOT_FALSE_fm( IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is true or unknown; int 0 otherwise (false) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a1f94799e9667bf19ae382019f289df1f"/><section>
+    <title>TSB_IS_NOT_TRUE_fm</title>
+<indexterm><primary>TSB_IS_NOT_TRUE_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_NOT_TRUE_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_NOT_TRUE_fm( IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is false or unknown; int 0 otherwise (true) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ac8387bf0425aad593db63eefeeae618c"/><section>
+    <title>TSB_IS_NOT_UNKNOWN_fm</title>
+<indexterm><primary>TSB_IS_NOT_UNKNOWN_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_NOT_UNKNOWN_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_NOT_UNKNOWN_fm( IN_VALUE)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) || (((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>)) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is true or false; 0 otherwise (unknown) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a2e27307b1eb00ee669cbcbb9886f1c8c"/><section>
+    <title>TSB_IS_TRUE_fm</title>
+<indexterm><primary>TSB_IS_TRUE_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_TRUE_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_TRUE_fm( IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) == <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is true; int 0 otherwise (false or unknown) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a3354437848948f3b34d227132b385c20"/><section>
+    <title>TSB_IS_UNKNOWN_fm</title>
+<indexterm><primary>TSB_IS_UNKNOWN_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_IS_UNKNOWN_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_IS_UNKNOWN_fm( IN_VALUE)&#160;&#160;&#160;((((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>) &amp;&amp; (((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(IN_VALUE)) != <link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if IN_VALUE is unknown; int 0 otherwise (true or false) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_VALUE</entry><entry>
+<para>safe-bool value to check </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a53071d9f93a04464f8d2ec51e263ac28"/><section>
+    <title>TSB_OPERAND_A_ERROR_fm</title>
+<indexterm><primary>TSB_OPERAND_A_ERROR_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_OPERAND_A_ERROR_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_OPERAND_A_ERROR_fm( IN_ERROR)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc">TSB_OPERAND_A_UNKNOWN_MASK_cm</link>) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand A. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_ERROR</entry><entry>
+<para>error mask (tsb_error_t) returned by safe logic operations </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc"/><section>
+    <title>TSB_OPERAND_A_UNKNOWN_MASK_cm</title>
+<indexterm><primary>TSB_OPERAND_A_UNKNOWN_MASK_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_OPERAND_A_UNKNOWN_MASK_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_OPERAND_A_UNKNOWN_MASK_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0xF0)</computeroutput></para><para>
+
+<para>mask indicating that first operand is unknown </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ae7de3e63b9d2667b7888279413b2f046"/><section>
+    <title>TSB_OPERAND_B_ERROR_fm</title>
+<indexterm><primary>TSB_OPERAND_B_ERROR_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_OPERAND_B_ERROR_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_OPERAND_B_ERROR_fm( IN_ERROR)&#160;&#160;&#160;(((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193">TSB_OPERAND_B_UNKNOWN_MASK_cm</link>) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand B. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_ERROR</entry><entry>
+<para>error mask (tsb_error_t) returned by safe logic operations </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193"/><section>
+    <title>TSB_OPERAND_B_UNKNOWN_MASK_cm</title>
+<indexterm><primary>TSB_OPERAND_B_UNKNOWN_MASK_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_OPERAND_B_UNKNOWN_MASK_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_OPERAND_B_UNKNOWN_MASK_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)0x0F)</computeroutput></para><para>
+
+<para>mask indicating that second operand is unknown </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aa485f93f4102ac99bd9fffb1c8d8c7e6"/><section>
+    <title>TSB_OPERAND_ERROR_fm</title>
+<indexterm><primary>TSB_OPERAND_ERROR_fm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_OPERAND_ERROR_fm</secondary></indexterm>
+<para><computeroutput>#define TSB_OPERAND_ERROR_fm( IN_ERROR)&#160;&#160;&#160;((((((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc">TSB_OPERAND_A_UNKNOWN_MASK_cm</link>) | (((<link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link>)(IN_ERROR)) &amp; <link linkend="_ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193">TSB_OPERAND_B_UNKNOWN_MASK_cm</link>)) != 0) ? <link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link> : <link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>)</computeroutput></para><para>
+
+<para>Macro returns int 1 if an parameter error (&quot;unknown value&quot;) is detected in operand A or operand B. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_ERROR</entry><entry>
+<para>error mask (tsb_error_t) returned by safe logic operations </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int standard bool logic value; 0 -&gt; false; 1 -&gt; true </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a"/><section>
+    <title>TSB_STDBOOL_FALSE_cm</title>
+<indexterm><primary>TSB_STDBOOL_FALSE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_STDBOOL_FALSE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_STDBOOL_FALSE_cm&#160;&#160;&#160;((int)0)</computeroutput></para><para>
+
+<para>standard boolean value - false -&gt; 0 as &quot;int&quot; </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0"/><section>
+    <title>TSB_STDBOOL_TRUE_cm</title>
+<indexterm><primary>TSB_STDBOOL_TRUE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_STDBOOL_TRUE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_STDBOOL_TRUE_cm&#160;&#160;&#160;((int)1)</computeroutput></para><para>
+
+<para>standard boolean value - true -&gt; 1 as &quot;int&quot; </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a120f3d8be8ea91b22d36a72b14648663"/><section>
+    <title>TSB_STRING_FALSE_cm</title>
+<indexterm><primary>TSB_STRING_FALSE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_STRING_FALSE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_STRING_FALSE_cm&#160;&#160;&#160;&quot;false&quot;</computeroutput></para><para>
+
+<para>representation of false value as string </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a8b55162690312ace4161581c74592725"/><section>
+    <title>TSB_STRING_TRUE_cm</title>
+<indexterm><primary>TSB_STRING_TRUE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_STRING_TRUE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_STRING_TRUE_cm&#160;&#160;&#160;&quot;true&quot;</computeroutput></para><para>
+
+<para>representation of true value as string </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1aefbbd62b32fc0f95cc37978bc1f8a090"/><section>
+    <title>TSB_STRING_UNKNOWN_cm</title>
+<indexterm><primary>TSB_STRING_UNKNOWN_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_STRING_UNKNOWN_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_STRING_UNKNOWN_cm&#160;&#160;&#160;&quot;unknown&quot;</computeroutput></para><para>
+
+<para>representation of unknown value as string </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05"/><section>
+    <title>TSB_TRUE_cm</title>
+<indexterm><primary>TSB_TRUE_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_TRUE_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_TRUE_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(85))</computeroutput></para><para>
+
+<para>true value; 85 decimal == 01010101b == 0x55 </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a042b2b6cfe533ab7e5fc2951001f1a27"/><section>
+    <title>TSB_UNKNOWN_cm</title>
+<indexterm><primary>TSB_UNKNOWN_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_UNKNOWN_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_UNKNOWN_cm&#160;&#160;&#160;((<link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link>)(0))</computeroutput></para><para>
+
+<para>unknown value; 0 == 00000000b == 0x00 </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a747884f5be92b0d908b2b3ad7fd8faeb"/><section>
+    <title>TSB_VERSION_INITIALIZER_cm</title>
+<indexterm><primary>TSB_VERSION_INITIALIZER_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_VERSION_INITIALIZER_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_VERSION_INITIALIZER_cm&#160;&#160;&#160;{1, 0, 0, 1}</computeroutput></para><para>
+
+<para>library version string </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a4cb730daf41812d897af72268b53cd26"/><section>
+    <title>TSB_VERSION_STRING_cm</title>
+<indexterm><primary>TSB_VERSION_STRING_cm</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>TSB_VERSION_STRING_cm</secondary></indexterm>
+<para><computeroutput>#define TSB_VERSION_STRING_cm&#160;&#160;&#160;&quot;1.0.0.1&quot;</computeroutput></para><para>
+
+<para>library version string </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a7741d6d90b66d8943ec276592edd704c"/><section>
+    <title>XNOR</title>
+<indexterm><primary>XNOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>XNOR</secondary></indexterm>
+<para><computeroutput>#define XNOR( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1a10221f7ae8289ac55956d7c9fa5756e7">tsb_xnor_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_xnor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic XNOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a705f8a8bfd7900be760931ebc9c26990"/><section>
+    <title>XOR</title>
+<indexterm><primary>XOR</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>XOR</secondary></indexterm>
+<para><computeroutput>#define XOR( IN_A,  IN_B)&#160;&#160;&#160;<link linkend="_ThreeStateBool_8c_1ab8750411d5ba17184942993d7a24476f">tsb_xor_f</link>((IN_A), (IN_B))</computeroutput></para><para>
+
+<para>wrapper macro for tsb_xor_f </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>IN_A</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>IN_B</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t as a result of logic XOR applied to A and B </para>
+</formalpara>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1"/><section>
+    <title>tsb_baseType_t</title>
+<indexterm><primary>tsb_baseType_t</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_baseType_t</secondary></indexterm>
+<para><computeroutput>typedef signed char <link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link></computeroutput></para><para>
+
+<para>base type for boolean value and error flags </para>
+</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14"/><section>
+    <title>tsb_error_t</title>
+<indexterm><primary>tsb_error_t</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_error_t</secondary></indexterm>
+<para><computeroutput>typedef <link linkend="_ThreeStateBool_8h_1a8a3991ae9bb52213cb6be655f9fa73e1">tsb_baseType_t</link> <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link></computeroutput></para><para>
+
+<para>byte-type to indicate operands are known or unknown </para>
+</para>
+</section>
+</section>
+<section>
+<title>Enumeration Type Documentation</title>
+<anchor xml:id="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4"/><section>
+    <title>__attribute__</title>
+<indexterm><primary>__attribute__</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>__attribute__</secondary></indexterm>
+<para><computeroutput>enum <link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4">__attribute__</link></computeroutput></para><para>
+
+<para>enumeration definition for safe(three) state boolean </para>
+</para>
+<informaltable frame="all">
+<title>Enumerator</title>
+    <tgroup cols="2" align="left" colsep="1" rowsep="1">
+      <colspec colname='c1'/>
+      <colspec colname='c2'/>
+<tbody>
+<row><entry><indexterm><primary>tsb_false_e</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_false_e</secondary></indexterm>
+<anchor xml:id="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e"/>tsb_false_e</entry><entry>
+<para>false value -86 decimal == 10101010b == 0xAA </para>
+</entry></row><row><entry><indexterm><primary>tsb_unknown_e</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_unknown_e</secondary></indexterm>
+<anchor xml:id="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4"/>tsb_unknown_e</entry><entry>
+<para>unknown value; 0 == 00000000b == 0x00 </para>
+</entry></row><row><entry><indexterm><primary>tsb_true_e</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_true_e</secondary></indexterm>
+<anchor xml:id="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce"/>tsb_true_e</entry><entry>
+<para>true value; 85 decimal == 01010101b == 0x55 </para>
+</entry></row>    </tbody>
+    </tgroup>
+</informaltable>
+<programlisting linenumbering="unnumbered">00098 {
+00100 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link>&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a666f9dbcd405489c00da9f9a5256c78b">TSB_FALSE_cm</link>,
+00102 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4">tsb_unknown_e</link>&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a042b2b6cfe533ab7e5fc2951001f1a27">TSB_UNKNOWN_cm</link>,
+00104 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link>&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a26c9019f220bf5adecada01976b73f05">TSB_TRUE_cm</link>
+00105 }&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4">__attribute__</link>((__packed__))&#32;tsb_boolean_t;
+</programlisting></section>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_ThreeStateBool_8h_1ae61a22256cab61d42a577b3f82041bec"/><section>
+    <title>tsb_and_f()</title>
+<indexterm><primary>tsb_and_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_and_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_and_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical AND of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) AND B(f) -&gt; RET(f)</para>
+
+<para>A(f) AND B(u) -&gt; RET(f)</para>
+
+<para>A(f) AND B(t) -&gt; RET(f)</para>
+
+<para>A(u) AND B(f) -&gt; RET(f)</para>
+
+<para>A(u) AND B(u) -&gt; RET(u)</para>
+
+<para>A(u) AND B(t) -&gt; RET(u)</para>
+
+<para>A(t) AND B(f) -&gt; RET(f)</para>
+
+<para>A(t) AND B(u) -&gt; RET(u)</para>
+
+<para>A(t) AND B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00301 {
+00302 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e">TSB_AND_fm</link>(in_a,&#32;in_b);
+00303 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a62661c3a9fd7ac595f3fff079d3fd3be"/><section>
+    <title>tsb_eq_f()</title>
+<indexterm><primary>tsb_eq_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_eq_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_eq_f (const tsb_boolean_t in_a)</computeroutput></para><para>
+
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>EQ A(f) -&gt; RET(f)</para>
+
+<para>EQ A(u) -&gt; RET(u)</para>
+
+<para>EQ A(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00291 {
+00292 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6">TSB_EQ_fm</link>(in_a);
+00293 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a49ff7c9059104477af617bbf43158012"/><section>
+    <title>tsb_fromChar_f()</title>
+<indexterm><primary>tsb_fromChar_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_fromChar_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_fromChar_f (const char in_c)</computeroutput></para><para>
+
+<para>function transforms character to tsb_boolean_t value </para>
+</para>
+
+<para>if character is &apos;t&apos;, function returns tsb_true_e/TSB_TRUE_cm if character is &apos;f&apos;, function returns tsb_false_e/TSB_FALSE_cm in all other case function returns tsb_unknown_e/TSB_UNKNOWN_cm</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_c</entry><entry>
+<para>input character </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t tsb_true_e/TSB_TRUE_cm; tsb_false_e/TSB_FALSE_cm; tsb_unknown_e/TSB_UNKNOWN_cm </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00428 {
+00429 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">switch</emphasis>&#32;(in_c)
+00430 &#32;&#32;&#32;&#32;{
+00431 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929">TSB_CHAR_FALSE_cm</link>:
+00432 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link>;
+00433 
+00434 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e">TSB_CHAR_TRUE_cm</link>:
+00435 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link>;
+00436 
+00437 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">default</emphasis>:
+00438 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4">tsb_unknown_e</link>;
+00439 &#32;&#32;&#32;&#32;}
+00440 }
+</programlisting><para>
+References <link linkend="_l00100">tsb_false_e</link>, <link linkend="_l00104">tsb_true_e</link>, and <link linkend="_l00102">tsb_unknown_e</link>.</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1ad0410a9df4c7b32a644f560e58b8b40a"/><section>
+    <title>tsb_getVersion_f()</title>
+<indexterm><primary>tsb_getVersion_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_getVersion_f</secondary></indexterm>
+<para><computeroutput>const <link linkend="_ThreeStateBool_8h_1structtsb__version__s">tsb_version_s</link> * tsb_getVersion_f (void )</computeroutput></para><para>
+
+<para>function returns pointer to version structure </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00443 {
+00444 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1structtsb__version__s">tsb_version_s</link>&#32;version&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a747884f5be92b0d908b2b3ad7fd8faeb">TSB_VERSION_INITIALIZER_cm</link>;
+00445 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;&amp;version;
+00446 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1ae22fc8e6116326d595dfe512be544dd7"/><section>
+    <title>tsb_getVersionStr_f()</title>
+<indexterm><primary>tsb_getVersionStr_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_getVersionStr_f</secondary></indexterm>
+<para><computeroutput>const char * tsb_getVersionStr_f (void )</computeroutput></para><para>
+
+<para>returns pointer to version null-terminated version string </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const char* pointer to version string; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00449 {
+00450 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;version&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a4cb730daf41812d897af72268b53cd26">TSB_VERSION_STRING_cm</link>;
+00451 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;version;
+00452 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a7e7bcac406b1e1261361455cfba98427"/><section>
+    <title>tsb_nand_f()</title>
+<indexterm><primary>tsb_nand_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_nand_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_nand_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical NAND of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(f) NAND B(u) -&gt; RET(t)</para>
+
+<para>A(f) NAND B(t) -&gt; RET(t)</para>
+
+<para>A(u) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(u) NAND B(u) -&gt; RET(u)</para>
+
+<para>A(u) NAND B(t) -&gt; RET(u)</para>
+
+<para>A(t) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(t) NAND B(u) -&gt; RET(u)</para>
+
+<para>A(t) NAND B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00306 {
+00307 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab">TSB_NAND_fm</link>(in_a,&#32;in_b);
+00308 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1af804f1be522100603477f0c77c03ad0e"/><section>
+    <title>tsb_nor_f()</title>
+<indexterm><primary>tsb_nor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_nor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_nor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical NOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) NOR B(f) -&gt; RET(t)</para>
+
+<para>A(f) NOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) NOR B(t) -&gt; RET(f)</para>
+
+<para>A(u) NOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) NOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) NOR B(t) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(f) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(u) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00316 {
+00317 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a">TSB_NOR_fm</link>(in_a,&#32;in_b);
+00318 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a1cdf5d4c7c43a51b6513a9df06f89602"/><section>
+    <title>tsb_not_f()</title>
+<indexterm><primary>tsb_not_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_not_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_not_f (const tsb_boolean_t in_a)</computeroutput></para><para>
+
+<para>Function returns negation of input parameter A. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>NOT A(f) -&gt; RET(t)</para>
+
+<para>NOT A(u) -&gt; RET(u)</para>
+
+<para>NOT A(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00296 {
+00297 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f">TSB_NOT_fm</link>(in_a);
+00298 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1aa400bfc44dac9d0ec19420006924e273"/><section>
+    <title>tsb_or_f()</title>
+<indexterm><primary>tsb_or_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_or_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_or_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical OR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) OR B(f) -&gt; RET(f)</para>
+
+<para>A(f) OR B(u) -&gt; RET(u)</para>
+
+<para>A(f) OR B(t) -&gt; RET(t)</para>
+
+<para>A(u) OR B(f) -&gt; RET(u)</para>
+
+<para>A(u) OR B(u) -&gt; RET(u)</para>
+
+<para>A(u) OR B(t) -&gt; RET(t)</para>
+
+<para>A(t) OR B(f) -&gt; RET(t)</para>
+
+<para>A(t) OR B(u) -&gt; RET(t)</para>
+
+<para>A(t) OR B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00311 {
+00312 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140">TSB_OR_fm</link>(in_a,&#32;in_b);
+00313 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1af40ec8e60e74c8d402dddee582798bad"/><section>
+    <title>tsb_safeAnd_f()</title>
+<indexterm><primary>tsb_safeAnd_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeAnd_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeAnd_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical AND of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) AND B(f) -&gt; RET(f)</para>
+
+<para>A(f) AND B(u) -&gt; RET(f)</para>
+
+<para>A(f) AND B(t) -&gt; RET(f)</para>
+
+<para>A(u) AND B(f) -&gt; RET(f)</para>
+
+<para>A(u) AND B(u) -&gt; RET(u)</para>
+
+<para>A(u) AND B(t) -&gt; RET(u)</para>
+
+<para>A(t) AND B(f) -&gt; RET(f)</para>
+
+<para>A(t) AND B(u) -&gt; RET(u)</para>
+
+<para>A(t) AND B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00343 {
+00344 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00345 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e">TSB_AND_fm</link>(in_a,&#32;in_b);
+00346 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a86e5e949a08ea2d2ff01c156f1eacd0e"/><section>
+    <title>tsb_safeEq_f()</title>
+<indexterm><primary>tsb_safeEq_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeEq_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeEq_f (const tsb_boolean_t in_a, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>EQ A(f) -&gt; RET(f)</para>
+
+<para>EQ A(u) -&gt; RET(u)</para>
+
+<para>EQ A(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00331 {
+00332 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84">TSB_SET_ERROR_A_fm</link>(in_a,&#32;out_error);
+00333 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6">TSB_EQ_fm</link>(in_a);
+00334 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1acccb6c928dc56cf2bb4aa06656f6bb25"/><section>
+    <title>tsb_safeNand_f()</title>
+<indexterm><primary>tsb_safeNand_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeNand_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeNand_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical NAND of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(f) NAND B(u) -&gt; RET(t)</para>
+
+<para>A(f) NAND B(t) -&gt; RET(t)</para>
+
+<para>A(u) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(u) NAND B(u) -&gt; RET(u)</para>
+
+<para>A(u) NAND B(t) -&gt; RET(u)</para>
+
+<para>A(t) NAND B(f) -&gt; RET(t)</para>
+
+<para>A(t) NAND B(u) -&gt; RET(u)</para>
+
+<para>A(t) NAND B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00349 {
+00350 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00351 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab">TSB_NAND_fm</link>(in_a,&#32;in_b);
+00352 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a215ae705cbbd41772ec7e0b765b4ed7a"/><section>
+    <title>tsb_safeNor_f()</title>
+<indexterm><primary>tsb_safeNor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeNor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeNor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical NOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) NOR B(f) -&gt; RET(t)</para>
+
+<para>A(f) NOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) NOR B(t) -&gt; RET(f)</para>
+
+<para>A(u) NOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) NOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) NOR B(t) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(f) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(u) -&gt; RET(f)</para>
+
+<para>A(t) NOR B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00361 {
+00362 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00363 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a">TSB_NOR_fm</link>(in_a,&#32;in_b);
+00364 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a8c1a14147f3c5921f68cc78d85d59241"/><section>
+    <title>tsb_safeNot_f()</title>
+<indexterm><primary>tsb_safeNot_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeNot_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeNot_f (const tsb_boolean_t in_a, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function returns negation of input parameter A. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>NOT A(f) -&gt; RET(t)</para>
+
+<para>NOT A(u) -&gt; RET(u)</para>
+
+<para>NOT A(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00337 {
+00338 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84">TSB_SET_ERROR_A_fm</link>(in_a,&#32;out_error);
+00339 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f">TSB_NOT_fm</link>(in_a);
+00340 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1aa0fa145c1ad7dd4585a438b863dbb03d"/><section>
+    <title>tsb_safeOr_f()</title>
+<indexterm><primary>tsb_safeOr_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeOr_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeOr_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical OR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) OR B(f) -&gt; RET(f)</para>
+
+<para>A(f) OR B(u) -&gt; RET(u)</para>
+
+<para>A(f) OR B(t) -&gt; RET(t)</para>
+
+<para>A(u) OR B(f) -&gt; RET(u)</para>
+
+<para>A(u) OR B(u) -&gt; RET(u)</para>
+
+<para>A(u) OR B(t) -&gt; RET(t)</para>
+
+<para>A(t) OR B(f) -&gt; RET(t)</para>
+
+<para>A(t) OR B(u) -&gt; RET(t)</para>
+
+<para>A(t) OR B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00355 {
+00356 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00357 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140">TSB_OR_fm</link>(in_a,&#32;in_b);
+00358 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a22bb03f421d42ec59c1e66f03471882f"/><section>
+    <title>tsb_safeXnor_f()</title>
+<indexterm><primary>tsb_safeXnor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeXnor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeXnor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical XNOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) XNOR B(f) -&gt; RET(t)</para>
+
+<para>A(f) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) XNOR B(t) -&gt; RET(f)</para>
+
+<para>A(u) XNOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) XNOR B(t) -&gt; RET(u)</para>
+
+<para>A(t) XNOR B(f) -&gt; RET(f)</para>
+
+<para>A(t) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(t) XNOR B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00373 {
+00374 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00375 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85">TSB_XNOR_fm</link>(in_a,&#32;in_b);
+00376 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a2cadc3a5a5e804dfa08b69e606f7fd3d"/><section>
+    <title>tsb_safeXor_f()</title>
+<indexterm><primary>tsb_safeXor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_safeXor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_safeXor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b, <link linkend="_ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14">tsb_error_t</link> *const out_error)</computeroutput></para><para>
+
+<para>Function return logical XOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) XOR B(f) -&gt; RET(f)</para>
+
+<para>A(f) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) XOR B(t) -&gt; RET(t)</para>
+
+<para>A(u) XOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) XOR B(t) -&gt; RET(u)</para>
+
+<para>A(t) XOR B(f) -&gt; RET(t)</para>
+
+<para>A(t) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(t) XOR B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                            <row>
+<entry>out_error</entry><entry>
+<para>parameter error mask </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00367 {
+00368 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78">TSB_SET_ERROR_AB_fm</link>(in_a,&#32;in_b,&#32;out_error);
+00369 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b">TSB_XOR_fm</link>(in_a,&#32;in_b);
+00370 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1a3fa3df774db40ea9cdd22d9f8dc6ed79"/><section>
+    <title>tsb_toChar_f()</title>
+<indexterm><primary>tsb_toChar_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_toChar_f</secondary></indexterm>
+<para><computeroutput>char tsb_toChar_f (const tsb_boolean_t in_a)</computeroutput></para><para>
+
+<para>char representation of tsb_boolean_t </para>
+</para>
+
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns char &quot;t&quot; if in_a is tsb_false_e/TSB_FALSE_cm function returns returns char &quot;f&quot; if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns char &quot;u&quot;</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>char printable character </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00413 {
+00414 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">switch</emphasis>&#32;(in_a)
+00415 &#32;&#32;&#32;&#32;{
+00416 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link>:
+00417 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929">TSB_CHAR_FALSE_cm</link>;
+00418 
+00419 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link>:
+00420 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e">TSB_CHAR_TRUE_cm</link>;
+00421 
+00422 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">default</emphasis>:
+00423 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a49ea7981401e68c38ed5517b241e13c5">TSB_CHAR_UNKNOWN_cm</link>;
+00424 &#32;&#32;&#32;&#32;}
+00425 }
+</programlisting><para>
+References <link linkend="_l00100">tsb_false_e</link>, and <link linkend="_l00104">tsb_true_e</link>.</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a53e3d093136c3aa067d1a0e371f450e6"/><section>
+    <title>tsb_toStdBool_f()</title>
+<indexterm><primary>tsb_toStdBool_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_toStdBool_f</secondary></indexterm>
+<para><computeroutput>int tsb_toStdBool_f (const tsb_boolean_t in_a)</computeroutput></para><para>
+
+<para>function transforms tsb_boolean_t to standard boolean representation </para>
+</para>
+
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns 1 if in_a is tsb_false_e/TSB_FALSE_cm function returns 0 if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns 0 if in_a is 0 or 1 if in_a is non-zero</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>int 0 as false; 1 as true </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00379 {
+00380 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">switch</emphasis>&#32;(in_a)
+00381 &#32;&#32;&#32;&#32;{
+00382 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link>:
+00383 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>;
+00384 
+00385 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link>:
+00386 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link>;
+00387 
+00388 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">default</emphasis>:
+00389 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;((in_a&#32;==&#32;0)&#32;?&#32;<link linkend="_ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a">TSB_STDBOOL_FALSE_cm</link>&#32;:&#32;<link linkend="_ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0">TSB_STDBOOL_TRUE_cm</link>);
+00390 &#32;&#32;&#32;&#32;}
+00391 }
+</programlisting><para>
+References <link linkend="_l00100">tsb_false_e</link>, and <link linkend="_l00104">tsb_true_e</link>.</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a678f51e6a06c30a8c020162191cb2876"/><section>
+    <title>tsb_toString_f()</title>
+<indexterm><primary>tsb_toString_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_toString_f</secondary></indexterm>
+<para><computeroutput>const char * tsb_toString_f (const tsb_boolean_t in_a)</computeroutput></para><para>
+
+<para>string representation of tsb_boolean_t </para>
+</para>
+
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns string &quot;true&quot; if in_a is tsb_false_e/TSB_FALSE_cm function returns returns string &quot;false&quot; if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns &quot;unknown&quot;</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>const char* pointer to string representing the value </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00394 {
+00395 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;strTrue&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a8b55162690312ace4161581c74592725">TSB_STRING_TRUE_cm</link>;
+00396 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;strFalse&#32;=&#32;<link linkend="_ThreeStateBool_8h_1a120f3d8be8ea91b22d36a72b14648663">TSB_STRING_FALSE_cm</link>;
+00397 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;strUnknown&#32;=&#32;<link linkend="_ThreeStateBool_8h_1aefbbd62b32fc0f95cc37978bc1f8a090">TSB_STRING_UNKNOWN_cm</link>;
+00398 
+00399 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">switch</emphasis>&#32;(in_a)
+00400 &#32;&#32;&#32;&#32;{
+00401 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e">tsb_false_e</link>:
+00402 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;strFalse;
+00403 
+00404 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">case</emphasis>&#32;<link linkend="_ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce">tsb_true_e</link>:
+00405 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;strTrue;
+00406 
+00407 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">default</emphasis>:
+00408 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;strUnknown;
+00409 &#32;&#32;&#32;&#32;}
+00410 }
+</programlisting><para>
+References <link linkend="_l00100">tsb_false_e</link>, and <link linkend="_l00104">tsb_true_e</link>.</para>
+</section>
+<anchor xml:id="_ThreeStateBool_8h_1a10221f7ae8289ac55956d7c9fa5756e7"/><section>
+    <title>tsb_xnor_f()</title>
+<indexterm><primary>tsb_xnor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_xnor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_xnor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical XNOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) XNOR B(f) -&gt; RET(t)</para>
+
+<para>A(f) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) XNOR B(t) -&gt; RET(f)</para>
+
+<para>A(u) XNOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) XNOR B(t) -&gt; RET(u)</para>
+
+<para>A(t) XNOR B(f) -&gt; RET(f)</para>
+
+<para>A(t) XNOR B(u) -&gt; RET(u)</para>
+
+<para>A(t) XNOR B(t) -&gt; RET(t)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00326 {
+00327 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85">TSB_XNOR_fm</link>(in_a,&#32;in_b);
+00328 }
+</programlisting></section>
+<anchor xml:id="_ThreeStateBool_8h_1ab8750411d5ba17184942993d7a24476f"/><section>
+    <title>tsb_xor_f()</title>
+<indexterm><primary>tsb_xor_f</primary><secondary>ThreeStateBool.h</secondary></indexterm>
+<indexterm><primary>ThreeStateBool.h</primary><secondary>tsb_xor_f</secondary></indexterm>
+<para><computeroutput>tsb_boolean_t tsb_xor_f (const tsb_boolean_t in_a, const tsb_boolean_t in_b)</computeroutput></para><para>
+
+<para>Function return logical XOR of input parameters A and B. </para>
+</para>
+
+<para>Complies with truth table:</para>
+
+<para>A(f) XOR B(f) -&gt; RET(f)</para>
+
+<para>A(f) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(f) XOR B(t) -&gt; RET(t)</para>
+
+<para>A(u) XOR B(f) -&gt; RET(u)</para>
+
+<para>A(u) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(u) XOR B(t) -&gt; RET(u)</para>
+
+<para>A(t) XOR B(f) -&gt; RET(t)</para>
+
+<para>A(t) XOR B(u) -&gt; RET(u)</para>
+
+<para>A(t) XOR B(t) -&gt; RET(f)</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>in_a</entry><entry>
+<para>input parameter A </para>
+</entry>
+                            </row>
+                            <row>
+<entry>in_b</entry><entry>
+<para>input parameter B </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00321 {
+00322 &#32;&#32;&#32;&#32;<link linkend="_ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b">TSB_XOR_fm</link>(in_a,&#32;in_b);
+00323 }
+</programlisting></section>
+</section>
+</section>
+</section>

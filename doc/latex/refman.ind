@@ -1,0 +1,317 @@
+\begin{theindex}
+
+  \item {\_\_attribute\_\_}
+    \subitem {ThreeStateBool.h}, \hyperpage{43}
+
+  \indexspace
+
+  \item {AND}
+    \subitem {ThreeStateBool.h}, \hyperpage{31}
+
+  \indexspace
+
+  \item {EQ}
+    \subitem {ThreeStateBool.h}, \hyperpage{31}
+
+  \indexspace
+
+  \item {NAND}
+    \subitem {ThreeStateBool.h}, \hyperpage{33}
+  \item {NOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{33}
+  \item {NOT}
+    \subitem {ThreeStateBool.h}, \hyperpage{33}
+
+  \indexspace
+
+  \item {OR}
+    \subitem {ThreeStateBool.h}, \hyperpage{34}
+
+  \indexspace
+
+  \item {SAND}
+    \subitem {ThreeStateBool.h}, \hyperpage{34}
+  \item {SEQ}
+    \subitem {ThreeStateBool.h}, \hyperpage{35}
+  \item {SNAND}
+    \subitem {ThreeStateBool.h}, \hyperpage{35}
+  \item {SNOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{35}
+  \item {SNOT}
+    \subitem {ThreeStateBool.h}, \hyperpage{36}
+  \item {SOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{36}
+  \item {src/ThreeStateBool.c}, \hyperpage{3}
+  \item {src/ThreeStateBool.h}, \hyperpage{27}
+  \item {SXNOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{36}
+  \item {SXOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{37}
+
+  \indexspace
+
+  \item {ThreeStateBool.c}
+    \subitem {tsb\_and\_f}, \hyperpage{13}
+    \subitem {TSB\_AND\_fm}, \hyperpage{5}
+    \subitem {tsb\_eq\_f}, \hyperpage{13}
+    \subitem {TSB\_EQ\_fm}, \hyperpage{6}
+    \subitem {tsb\_fromChar\_f}, \hyperpage{14}
+    \subitem {tsb\_getVersion\_f}, \hyperpage{14}
+    \subitem {tsb\_getVersionStr\_f}, \hyperpage{15}
+    \subitem {tsb\_nand\_f}, \hyperpage{15}
+    \subitem {TSB\_NAND\_fm}, \hyperpage{6}
+    \subitem {tsb\_nor\_f}, \hyperpage{16}
+    \subitem {TSB\_NOR\_fm}, \hyperpage{7}
+    \subitem {tsb\_not\_f}, \hyperpage{16}
+    \subitem {TSB\_NOT\_fm}, \hyperpage{8}
+    \subitem {tsb\_or\_f}, \hyperpage{17}
+    \subitem {TSB\_OR\_fm}, \hyperpage{9}
+    \subitem {tsb\_safeAnd\_f}, \hyperpage{18}
+    \subitem {tsb\_safeEq\_f}, \hyperpage{19}
+    \subitem {tsb\_safeNand\_f}, \hyperpage{19}
+    \subitem {tsb\_safeNor\_f}, \hyperpage{20}
+    \subitem {tsb\_safeNot\_f}, \hyperpage{21}
+    \subitem {tsb\_safeOr\_f}, \hyperpage{21}
+    \subitem {tsb\_safeXnor\_f}, \hyperpage{22}
+    \subitem {tsb\_safeXor\_f}, \hyperpage{23}
+    \subitem {TSB\_SET\_ERROR\_A\_fm}, \hyperpage{10}
+    \subitem {TSB\_SET\_ERROR\_AB\_fm}, \hyperpage{10}
+    \subitem {tsb\_toChar\_f}, \hyperpage{23}
+    \subitem {tsb\_toStdBool\_f}, \hyperpage{24}
+    \subitem {tsb\_toString\_f}, \hyperpage{24}
+    \subitem {tsb\_xnor\_f}, \hyperpage{25}
+    \subitem {TSB\_XNOR\_fm}, \hyperpage{11}
+    \subitem {tsb\_xor\_f}, \hyperpage{26}
+    \subitem {TSB\_XOR\_fm}, \hyperpage{12}
+  \item {ThreeStateBool.h}
+    \subitem {\_\_attribute\_\_}, \hyperpage{43}
+    \subitem {AND}, \hyperpage{31}
+    \subitem {EQ}, \hyperpage{31}
+    \subitem {NAND}, \hyperpage{33}
+    \subitem {NOR}, \hyperpage{33}
+    \subitem {NOT}, \hyperpage{33}
+    \subitem {OR}, \hyperpage{34}
+    \subitem {SAND}, \hyperpage{34}
+    \subitem {SEQ}, \hyperpage{35}
+    \subitem {SNAND}, \hyperpage{35}
+    \subitem {SNOR}, \hyperpage{35}
+    \subitem {SNOT}, \hyperpage{36}
+    \subitem {SOR}, \hyperpage{36}
+    \subitem {SXNOR}, \hyperpage{36}
+    \subitem {SXOR}, \hyperpage{37}
+    \subitem {tsb\_and\_f}, \hyperpage{44}
+    \subitem {TSB\_BASETYPE\_MAX\_cm}, \hyperpage{37}
+    \subitem {TSB\_BASETYPE\_MIN\_cm}, \hyperpage{37}
+    \subitem {tsb\_baseType\_t}, \hyperpage{43}
+    \subitem {TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}, \hyperpage{37}
+    \subitem {TSB\_CHAR\_FALSE\_cm}, \hyperpage{38}
+    \subitem {TSB\_CHAR\_TRUE\_cm}, \hyperpage{38}
+    \subitem {TSB\_CHAR\_UNKNOWN\_cm}, \hyperpage{38}
+    \subitem {tsb\_eq\_f}, \hyperpage{44}
+    \subitem {tsb\_error\_t}, \hyperpage{43}
+    \subitem {TSB\_FALSE\_cm}, \hyperpage{38}
+    \subitem {tsb\_false\_e}, \hyperpage{44}
+    \subitem {tsb\_fromChar\_f}, \hyperpage{45}
+    \subitem {tsb\_getVersion\_f}, \hyperpage{46}
+    \subitem {tsb\_getVersionStr\_f}, \hyperpage{46}
+    \subitem {TSB\_IS\_FALSE\_fm}, \hyperpage{38}
+    \subitem {TSB\_IS\_NOT\_FALSE\_fm}, \hyperpage{38}
+    \subitem {TSB\_IS\_NOT\_TRUE\_fm}, \hyperpage{39}
+    \subitem {TSB\_IS\_NOT\_UNKNOWN\_fm}, \hyperpage{39}
+    \subitem {TSB\_IS\_TRUE\_fm}, \hyperpage{39}
+    \subitem {TSB\_IS\_UNKNOWN\_fm}, \hyperpage{40}
+    \subitem {tsb\_nand\_f}, \hyperpage{46}
+    \subitem {tsb\_nor\_f}, \hyperpage{47}
+    \subitem {tsb\_not\_f}, \hyperpage{47}
+    \subitem {TSB\_OPERAND\_A\_ERROR\_fm}, \hyperpage{40}
+    \subitem {TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}, \hyperpage{40}
+    \subitem {TSB\_OPERAND\_B\_ERROR\_fm}, \hyperpage{41}
+    \subitem {TSB\_OPERAND\_B\_UNKNOWN\_MASK\_cm}, \hyperpage{41}
+    \subitem {TSB\_OPERAND\_ERROR\_fm}, \hyperpage{41}
+    \subitem {tsb\_or\_f}, \hyperpage{48}
+    \subitem {tsb\_safeAnd\_f}, \hyperpage{49}
+    \subitem {tsb\_safeEq\_f}, \hyperpage{50}
+    \subitem {tsb\_safeNand\_f}, \hyperpage{50}
+    \subitem {tsb\_safeNor\_f}, \hyperpage{51}
+    \subitem {tsb\_safeNot\_f}, \hyperpage{52}
+    \subitem {tsb\_safeOr\_f}, \hyperpage{52}
+    \subitem {tsb\_safeXnor\_f}, \hyperpage{53}
+    \subitem {tsb\_safeXor\_f}, \hyperpage{54}
+    \subitem {TSB\_STDBOOL\_FALSE\_cm}, \hyperpage{41}
+    \subitem {TSB\_STDBOOL\_TRUE\_cm}, \hyperpage{41}
+    \subitem {TSB\_STRING\_FALSE\_cm}, \hyperpage{42}
+    \subitem {TSB\_STRING\_TRUE\_cm}, \hyperpage{42}
+    \subitem {TSB\_STRING\_UNKNOWN\_cm}, \hyperpage{42}
+    \subitem {tsb\_toChar\_f}, \hyperpage{54}
+    \subitem {tsb\_toStdBool\_f}, \hyperpage{55}
+    \subitem {tsb\_toString\_f}, \hyperpage{55}
+    \subitem {TSB\_TRUE\_cm}, \hyperpage{42}
+    \subitem {tsb\_true\_e}, \hyperpage{44}
+    \subitem {TSB\_UNKNOWN\_cm}, \hyperpage{42}
+    \subitem {tsb\_unknown\_e}, \hyperpage{44}
+    \subitem {TSB\_VERSION\_INITIALIZER\_cm}, \hyperpage{42}
+    \subitem {TSB\_VERSION\_STRING\_cm}, \hyperpage{42}
+    \subitem {tsb\_xnor\_f}, \hyperpage{56}
+    \subitem {tsb\_xor\_f}, \hyperpage{57}
+    \subitem {XNOR}, \hyperpage{42}
+    \subitem {XOR}, \hyperpage{43}
+  \item {tsb\_and\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{13}
+    \subitem {ThreeStateBool.h}, \hyperpage{44}
+  \item {TSB\_AND\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{5}
+  \item {TSB\_BASETYPE\_MAX\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{37}
+  \item {TSB\_BASETYPE\_MIN\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{37}
+  \item {tsb\_baseType\_t}
+    \subitem {ThreeStateBool.h}, \hyperpage{43}
+  \item {TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{37}
+  \item {TSB\_CHAR\_FALSE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {TSB\_CHAR\_TRUE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {TSB\_CHAR\_UNKNOWN\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {tsb\_eq\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{13}
+    \subitem {ThreeStateBool.h}, \hyperpage{44}
+  \item {TSB\_EQ\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{6}
+  \item {tsb\_error\_t}
+    \subitem {ThreeStateBool.h}, \hyperpage{43}
+  \item {TSB\_FALSE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {tsb\_false\_e}
+    \subitem {ThreeStateBool.h}, \hyperpage{44}
+  \item {tsb\_fromChar\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{14}
+    \subitem {ThreeStateBool.h}, \hyperpage{45}
+  \item {tsb\_getVersion\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{14}
+    \subitem {ThreeStateBool.h}, \hyperpage{46}
+  \item {tsb\_getVersionStr\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{15}
+    \subitem {ThreeStateBool.h}, \hyperpage{46}
+  \item {TSB\_IS\_FALSE\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {TSB\_IS\_NOT\_FALSE\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{38}
+  \item {TSB\_IS\_NOT\_TRUE\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{39}
+  \item {TSB\_IS\_NOT\_UNKNOWN\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{39}
+  \item {TSB\_IS\_TRUE\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{39}
+  \item {TSB\_IS\_UNKNOWN\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{40}
+  \item {tsb\_nand\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{15}
+    \subitem {ThreeStateBool.h}, \hyperpage{46}
+  \item {TSB\_NAND\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{6}
+  \item {tsb\_nor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{16}
+    \subitem {ThreeStateBool.h}, \hyperpage{47}
+  \item {TSB\_NOR\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{7}
+  \item {tsb\_not\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{16}
+    \subitem {ThreeStateBool.h}, \hyperpage{47}
+  \item {TSB\_NOT\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{8}
+  \item {TSB\_OPERAND\_A\_ERROR\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{40}
+  \item {TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{40}
+  \item {TSB\_OPERAND\_B\_ERROR\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{41}
+  \item {TSB\_OPERAND\_B\_UNKNOWN\_MASK\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{41}
+  \item {TSB\_OPERAND\_ERROR\_fm}
+    \subitem {ThreeStateBool.h}, \hyperpage{41}
+  \item {tsb\_or\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{17}
+    \subitem {ThreeStateBool.h}, \hyperpage{48}
+  \item {TSB\_OR\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{9}
+  \item {tsb\_safeAnd\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{18}
+    \subitem {ThreeStateBool.h}, \hyperpage{49}
+  \item {tsb\_safeEq\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{19}
+    \subitem {ThreeStateBool.h}, \hyperpage{50}
+  \item {tsb\_safeNand\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{19}
+    \subitem {ThreeStateBool.h}, \hyperpage{50}
+  \item {tsb\_safeNor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{20}
+    \subitem {ThreeStateBool.h}, \hyperpage{51}
+  \item {tsb\_safeNot\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{21}
+    \subitem {ThreeStateBool.h}, \hyperpage{52}
+  \item {tsb\_safeOr\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{21}
+    \subitem {ThreeStateBool.h}, \hyperpage{52}
+  \item {tsb\_safeXnor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{22}
+    \subitem {ThreeStateBool.h}, \hyperpage{53}
+  \item {tsb\_safeXor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{23}
+    \subitem {ThreeStateBool.h}, \hyperpage{54}
+  \item {TSB\_SET\_ERROR\_A\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{10}
+  \item {TSB\_SET\_ERROR\_AB\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{10}
+  \item {TSB\_STDBOOL\_FALSE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{41}
+  \item {TSB\_STDBOOL\_TRUE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{41}
+  \item {TSB\_STRING\_FALSE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {TSB\_STRING\_TRUE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {TSB\_STRING\_UNKNOWN\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {tsb\_toChar\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{23}
+    \subitem {ThreeStateBool.h}, \hyperpage{54}
+  \item {tsb\_toStdBool\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{24}
+    \subitem {ThreeStateBool.h}, \hyperpage{55}
+  \item {tsb\_toString\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{24}
+    \subitem {ThreeStateBool.h}, \hyperpage{55}
+  \item {TSB\_TRUE\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {tsb\_true\_e}
+    \subitem {ThreeStateBool.h}, \hyperpage{44}
+  \item {TSB\_UNKNOWN\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {tsb\_unknown\_e}
+    \subitem {ThreeStateBool.h}, \hyperpage{44}
+  \item {TSB\_VERSION\_INITIALIZER\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {tsb\_version\_s}, \hyperpage{30}
+  \item {TSB\_VERSION\_STRING\_cm}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {tsb\_xnor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{25}
+    \subitem {ThreeStateBool.h}, \hyperpage{56}
+  \item {TSB\_XNOR\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{11}
+  \item {tsb\_xor\_f}
+    \subitem {ThreeStateBool.c}, \hyperpage{26}
+    \subitem {ThreeStateBool.h}, \hyperpage{57}
+  \item {TSB\_XOR\_fm}
+    \subitem {ThreeStateBool.c}, \hyperpage{12}
+
+  \indexspace
+
+  \item {XNOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{42}
+  \item {XOR}
+    \subitem {ThreeStateBool.h}, \hyperpage{43}
+
+\end{theindex}

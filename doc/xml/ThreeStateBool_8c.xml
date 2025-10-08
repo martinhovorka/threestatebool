@@ -1,0 +1,1941 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ThreeStateBool_8c" kind="file" language="C++">
+    <compoundname>ThreeStateBool.c</compoundname>
+    <includes refid="ThreeStateBool_8h" local="yes">ThreeStateBool.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/ThreeStateBool.c</label>
+        <link refid="ThreeStateBool_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ThreeStateBool.h</label>
+        <link refid="ThreeStateBool_8h"/>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e" prot="public" static="no">
+        <name>TSB_AND_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+    case tsb_true_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    default: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic AND </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="101" column="9" bodyfile="src/ThreeStateBool.c" bodystart="101" bodyend="124"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6" prot="public" static="no">
+        <name>TSB_EQ_fm</name>
+        <param><defname>IN_A</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+    case tsb_true_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+    default: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic EQ </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="66" column="9" bodyfile="src/ThreeStateBool.c" bodystart="66" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab" prot="public" static="no">
+        <name>TSB_NAND_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+    case tsb_true_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    default: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic NAND </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="133" column="9" bodyfile="src/ThreeStateBool.c" bodystart="133" bodyend="156"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a" prot="public" static="no">
+        <name>TSB_NOR_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    case tsb_true_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+    default: \
+        switch (IN_B) \
+        { \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic NOR </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="197" column="9" bodyfile="src/ThreeStateBool.c" bodystart="197" bodyend="220"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f" prot="public" static="no">
+        <name>TSB_NOT_fm</name>
+        <param><defname>IN_A</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+    case tsb_true_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+    default: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic NOT </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="83" column="9" bodyfile="src/ThreeStateBool.c" bodystart="83" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140" prot="public" static="no">
+        <name>TSB_OR_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    case tsb_true_e: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+    default: \
+        switch (IN_B) \
+        { \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic OR </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="165" column="9" bodyfile="src/ThreeStateBool.c" bodystart="165" bodyend="188"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84" prot="public" static="no">
+        <name>TSB_SET_ERROR_A_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>OUT_ERROR</defname></param>
+        <initializer>    if (OUT_ERROR != ((void*)0)) \
+    { \
+        *OUT_ERROR = <ref refid="ThreeStateBool_8h_1acc0b4eeeace12946933441c65c2d9c92" kindref="member">TSB_BOTH_OPERANDS_KNOWN_MASK_cm</ref>; \
+        if (<ref refid="ThreeStateBool_8h_1a3354437848948f3b34d227132b385c20" kindref="member">TSB_IS_UNKNOWN_fm</ref>(IN_A)) \
+        { \
+            *OUT_ERROR |= <ref refid="ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc" kindref="member">TSB_OPERAND_A_UNKNOWN_MASK_cm</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of setting of error masks for input parameter A </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OUT_ERROR</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pointer to output mask for signalling errors </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="50" column="9" bodyfile="src/ThreeStateBool.c" bodystart="50" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" prot="public" static="no">
+        <name>TSB_SET_ERROR_AB_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <param><defname>OUT_ERROR</defname></param>
+        <initializer>    if (OUT_ERROR != ((void*)0)) \
+    { \
+        *OUT_ERROR = <ref refid="ThreeStateBool_8h_1acc0b4eeeace12946933441c65c2d9c92" kindref="member">TSB_BOTH_OPERANDS_KNOWN_MASK_cm</ref>; \
+        if (<ref refid="ThreeStateBool_8h_1a3354437848948f3b34d227132b385c20" kindref="member">TSB_IS_UNKNOWN_fm</ref>(IN_A)) \
+        { \
+            *OUT_ERROR |= <ref refid="ThreeStateBool_8h_1ad18e9459d0509e1534d224952046e4cc" kindref="member">TSB_OPERAND_A_UNKNOWN_MASK_cm</ref>; \
+        } \
+        if (<ref refid="ThreeStateBool_8h_1a3354437848948f3b34d227132b385c20" kindref="member">TSB_IS_UNKNOWN_fm</ref>(IN_B)) \
+        { \
+            *OUT_ERROR |= <ref refid="ThreeStateBool_8h_1a027e2d1b88faa95e850476161f868193" kindref="member">TSB_OPERAND_B_UNKNOWN_MASK_cm</ref>; \
+        } \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of setting of error masks for input parameters A and B </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OUT_ERROR</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pointer to output mask for signalling errors </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="30" column="9" bodyfile="src/ThreeStateBool.c" bodystart="30" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85" prot="public" static="no">
+        <name>TSB_XNOR_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    case tsb_true_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    default: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic XNOR </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="263" column="9" bodyfile="src/ThreeStateBool.c" bodystart="263" bodyend="288"/>
+      </memberdef>
+      <memberdef kind="define" id="ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b" prot="public" static="no">
+        <name>TSB_XOR_fm</name>
+        <param><defname>IN_A</defname></param>
+        <param><defname>IN_B</defname></param>
+        <initializer>    switch (IN_A) \
+    { \
+    case tsb_false_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    case tsb_true_e: \
+        switch (IN_B) \
+        { \
+            case tsb_false_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>; \
+            case tsb_true_e: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>; \
+            default: \
+                return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+        } \
+    default: \
+        return <ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>; \
+    }</initializer>
+        <briefdescription>
+<para>macro implementation of logic XOR </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>IN_A</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>IN_B</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t as a resulting value for function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="229" column="9" bodyfile="src/ThreeStateBool.c" bodystart="229" bodyend="254"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ThreeStateBool_8c_1ae61a22256cab61d42a577b3f82041bec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_and_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_and_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical AND of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) AND B(f) -&gt; RET(f)</para>
+<para>A(f) AND B(u) -&gt; RET(f)</para>
+<para>A(f) AND B(t) -&gt; RET(f)</para>
+<para>A(u) AND B(f) -&gt; RET(f)</para>
+<para>A(u) AND B(u) -&gt; RET(u)</para>
+<para>A(u) AND B(t) -&gt; RET(u)</para>
+<para>A(t) AND B(f) -&gt; RET(f)</para>
+<para>A(t) AND B(u) -&gt; RET(u)</para>
+<para>A(t) AND B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="300" column="15" bodyfile="src/ThreeStateBool.c" bodystart="300" bodyend="303"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a62661c3a9fd7ac595f3fff079d3fd3be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_eq_f</definition>
+        <argsstring>(const tsb_boolean_t in_a)</argsstring>
+        <name>tsb_eq_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <briefdescription>
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>EQ A(f) -&gt; RET(f)</para>
+<para>EQ A(u) -&gt; RET(u)</para>
+<para>EQ A(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="290" column="15" bodyfile="src/ThreeStateBool.c" bodystart="290" bodyend="293"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a49ff7c9059104477af617bbf43158012" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_fromChar_f</definition>
+        <argsstring>(const char in_c)</argsstring>
+        <name>tsb_fromChar_f</name>
+        <param>
+          <type>const char</type>
+          <declname>in_c</declname>
+        </param>
+        <briefdescription>
+<para>function transforms character to tsb_boolean_t value </para>
+        </briefdescription>
+        <detaileddescription>
+<para>if character is &apos;t&apos;, function returns tsb_true_e/TSB_TRUE_cm if character is &apos;f&apos;, function returns tsb_false_e/TSB_FALSE_cm in all other case function returns tsb_unknown_e/TSB_UNKNOWN_cm</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input character </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t tsb_true_e/TSB_TRUE_cm; tsb_false_e/TSB_FALSE_cm; tsb_unknown_e/TSB_UNKNOWN_cm </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="427" column="15" bodyfile="src/ThreeStateBool.c" bodystart="427" bodyend="440"/>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" compoundref="ThreeStateBool_8h" startline="100">tsb_false_e</references>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" compoundref="ThreeStateBool_8h" startline="104">tsb_true_e</references>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" compoundref="ThreeStateBool_8h" startline="102">tsb_unknown_e</references>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1ad0410a9df4c7b32a644f560e58b8b40a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const <ref refid="structtsb__version__s" kindref="compound">tsb_version_s</ref> *</type>
+        <definition>const tsb_version_s * tsb_getVersion_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>tsb_getVersion_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>function returns pointer to version structure </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="442" column="21" bodyfile="src/ThreeStateBool.c" bodystart="442" bodyend="446"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1ae22fc8e6116326d595dfe512be544dd7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * tsb_getVersionStr_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>tsb_getVersionStr_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>returns pointer to version null-terminated version string </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const char* pointer to version string; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="448" column="12" bodyfile="src/ThreeStateBool.c" bodystart="448" bodyend="452"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a7e7bcac406b1e1261361455cfba98427" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_nand_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_nand_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical NAND of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) NAND B(f) -&gt; RET(t)</para>
+<para>A(f) NAND B(u) -&gt; RET(t)</para>
+<para>A(f) NAND B(t) -&gt; RET(t)</para>
+<para>A(u) NAND B(f) -&gt; RET(t)</para>
+<para>A(u) NAND B(u) -&gt; RET(u)</para>
+<para>A(u) NAND B(t) -&gt; RET(u)</para>
+<para>A(t) NAND B(f) -&gt; RET(t)</para>
+<para>A(t) NAND B(u) -&gt; RET(u)</para>
+<para>A(t) NAND B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="305" column="15" bodyfile="src/ThreeStateBool.c" bodystart="305" bodyend="308"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1af804f1be522100603477f0c77c03ad0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_nor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_nor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical NOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) NOR B(f) -&gt; RET(t)</para>
+<para>A(f) NOR B(u) -&gt; RET(u)</para>
+<para>A(f) NOR B(t) -&gt; RET(f)</para>
+<para>A(u) NOR B(f) -&gt; RET(u)</para>
+<para>A(u) NOR B(u) -&gt; RET(u)</para>
+<para>A(u) NOR B(t) -&gt; RET(f)</para>
+<para>A(t) NOR B(f) -&gt; RET(f)</para>
+<para>A(t) NOR B(u) -&gt; RET(f)</para>
+<para>A(t) NOR B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="315" column="15" bodyfile="src/ThreeStateBool.c" bodystart="315" bodyend="318"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a1cdf5d4c7c43a51b6513a9df06f89602" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_not_f</definition>
+        <argsstring>(const tsb_boolean_t in_a)</argsstring>
+        <name>tsb_not_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <briefdescription>
+<para>Function returns negation of input parameter A. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>NOT A(f) -&gt; RET(t)</para>
+<para>NOT A(u) -&gt; RET(u)</para>
+<para>NOT A(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="295" column="15" bodyfile="src/ThreeStateBool.c" bodystart="295" bodyend="298"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1aa400bfc44dac9d0ec19420006924e273" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_or_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_or_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical OR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) OR B(f) -&gt; RET(f)</para>
+<para>A(f) OR B(u) -&gt; RET(u)</para>
+<para>A(f) OR B(t) -&gt; RET(t)</para>
+<para>A(u) OR B(f) -&gt; RET(u)</para>
+<para>A(u) OR B(u) -&gt; RET(u)</para>
+<para>A(u) OR B(t) -&gt; RET(t)</para>
+<para>A(t) OR B(f) -&gt; RET(t)</para>
+<para>A(t) OR B(u) -&gt; RET(t)</para>
+<para>A(t) OR B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="310" column="15" bodyfile="src/ThreeStateBool.c" bodystart="310" bodyend="313"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1af40ec8e60e74c8d402dddee582798bad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeAnd_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeAnd_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical AND of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) AND B(f) -&gt; RET(f)</para>
+<para>A(f) AND B(u) -&gt; RET(f)</para>
+<para>A(f) AND B(t) -&gt; RET(f)</para>
+<para>A(u) AND B(f) -&gt; RET(f)</para>
+<para>A(u) AND B(u) -&gt; RET(u)</para>
+<para>A(u) AND B(t) -&gt; RET(u)</para>
+<para>A(t) AND B(f) -&gt; RET(f)</para>
+<para>A(t) AND B(u) -&gt; RET(u)</para>
+<para>A(t) AND B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="342" column="15" bodyfile="src/ThreeStateBool.c" bodystart="342" bodyend="346"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a86e5e949a08ea2d2ff01c156f1eacd0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeEq_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeEq_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function returns input parameter A (normalized to 0xAA, 0, 0x55) </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>EQ A(f) -&gt; RET(f)</para>
+<para>EQ A(u) -&gt; RET(u)</para>
+<para>EQ A(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="330" column="15" bodyfile="src/ThreeStateBool.c" bodystart="330" bodyend="334"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1acccb6c928dc56cf2bb4aa06656f6bb25" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeNand_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeNand_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical NAND of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) NAND B(f) -&gt; RET(t)</para>
+<para>A(f) NAND B(u) -&gt; RET(t)</para>
+<para>A(f) NAND B(t) -&gt; RET(t)</para>
+<para>A(u) NAND B(f) -&gt; RET(t)</para>
+<para>A(u) NAND B(u) -&gt; RET(u)</para>
+<para>A(u) NAND B(t) -&gt; RET(u)</para>
+<para>A(t) NAND B(f) -&gt; RET(t)</para>
+<para>A(t) NAND B(u) -&gt; RET(u)</para>
+<para>A(t) NAND B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="348" column="15" bodyfile="src/ThreeStateBool.c" bodystart="348" bodyend="352"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a215ae705cbbd41772ec7e0b765b4ed7a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeNor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeNor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical NOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) NOR B(f) -&gt; RET(t)</para>
+<para>A(f) NOR B(u) -&gt; RET(u)</para>
+<para>A(f) NOR B(t) -&gt; RET(f)</para>
+<para>A(u) NOR B(f) -&gt; RET(u)</para>
+<para>A(u) NOR B(u) -&gt; RET(u)</para>
+<para>A(u) NOR B(t) -&gt; RET(f)</para>
+<para>A(t) NOR B(f) -&gt; RET(f)</para>
+<para>A(t) NOR B(u) -&gt; RET(f)</para>
+<para>A(t) NOR B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="360" column="15" bodyfile="src/ThreeStateBool.c" bodystart="360" bodyend="364"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a8c1a14147f3c5921f68cc78d85d59241" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeNot_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeNot_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function returns negation of input parameter A. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>NOT A(f) -&gt; RET(t)</para>
+<para>NOT A(u) -&gt; RET(u)</para>
+<para>NOT A(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="336" column="15" bodyfile="src/ThreeStateBool.c" bodystart="336" bodyend="340"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1aa0fa145c1ad7dd4585a438b863dbb03d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeOr_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeOr_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical OR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) OR B(f) -&gt; RET(f)</para>
+<para>A(f) OR B(u) -&gt; RET(u)</para>
+<para>A(f) OR B(t) -&gt; RET(t)</para>
+<para>A(u) OR B(f) -&gt; RET(u)</para>
+<para>A(u) OR B(u) -&gt; RET(u)</para>
+<para>A(u) OR B(t) -&gt; RET(t)</para>
+<para>A(t) OR B(f) -&gt; RET(t)</para>
+<para>A(t) OR B(u) -&gt; RET(t)</para>
+<para>A(t) OR B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="354" column="15" bodyfile="src/ThreeStateBool.c" bodystart="354" bodyend="358"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a22bb03f421d42ec59c1e66f03471882f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeXnor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeXnor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical XNOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) XNOR B(f) -&gt; RET(t)</para>
+<para>A(f) XNOR B(u) -&gt; RET(u)</para>
+<para>A(f) XNOR B(t) -&gt; RET(f)</para>
+<para>A(u) XNOR B(f) -&gt; RET(u)</para>
+<para>A(u) XNOR B(u) -&gt; RET(u)</para>
+<para>A(u) XNOR B(t) -&gt; RET(u)</para>
+<para>A(t) XNOR B(f) -&gt; RET(f)</para>
+<para>A(t) XNOR B(u) -&gt; RET(u)</para>
+<para>A(t) XNOR B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="372" column="15" bodyfile="src/ThreeStateBool.c" bodystart="372" bodyend="376"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a2cadc3a5a5e804dfa08b69e606f7fd3d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_safeXor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b, tsb_error_t *const out_error)</argsstring>
+        <name>tsb_safeXor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref> *const</type>
+          <declname>out_error</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical XOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) XOR B(f) -&gt; RET(f)</para>
+<para>A(f) XOR B(u) -&gt; RET(u)</para>
+<para>A(f) XOR B(t) -&gt; RET(t)</para>
+<para>A(u) XOR B(f) -&gt; RET(u)</para>
+<para>A(u) XOR B(u) -&gt; RET(u)</para>
+<para>A(u) XOR B(t) -&gt; RET(u)</para>
+<para>A(t) XOR B(f) -&gt; RET(t)</para>
+<para>A(t) XOR B(u) -&gt; RET(u)</para>
+<para>A(t) XOR B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>out_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter error mask </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="366" column="15" bodyfile="src/ThreeStateBool.c" bodystart="366" bodyend="370"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a3fa3df774db40ea9cdd22d9f8dc6ed79" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char</type>
+        <definition>char tsb_toChar_f</definition>
+        <argsstring>(const tsb_boolean_t in_a)</argsstring>
+        <name>tsb_toChar_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <briefdescription>
+<para>char representation of tsb_boolean_t </para>
+        </briefdescription>
+        <detaileddescription>
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns char &quot;t&quot; if in_a is tsb_false_e/TSB_FALSE_cm function returns returns char &quot;f&quot; if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns char &quot;u&quot;</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>char printable character </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="412" column="6" bodyfile="src/ThreeStateBool.c" bodystart="412" bodyend="425"/>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" compoundref="ThreeStateBool_8h" startline="100">tsb_false_e</references>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" compoundref="ThreeStateBool_8h" startline="104">tsb_true_e</references>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a53e3d093136c3aa067d1a0e371f450e6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tsb_toStdBool_f</definition>
+        <argsstring>(const tsb_boolean_t in_a)</argsstring>
+        <name>tsb_toStdBool_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <briefdescription>
+<para>function transforms tsb_boolean_t to standard boolean representation </para>
+        </briefdescription>
+        <detaileddescription>
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns 1 if in_a is tsb_false_e/TSB_FALSE_cm function returns 0 if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns 0 if in_a is 0 or 1 if in_a is non-zero</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int 0 as false; 1 as true </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="378" column="5" bodyfile="src/ThreeStateBool.c" bodystart="378" bodyend="391"/>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" compoundref="ThreeStateBool_8h" startline="100">tsb_false_e</references>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" compoundref="ThreeStateBool_8h" startline="104">tsb_true_e</references>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a678f51e6a06c30a8c020162191cb2876" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * tsb_toString_f</definition>
+        <argsstring>(const tsb_boolean_t in_a)</argsstring>
+        <name>tsb_toString_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <briefdescription>
+<para>string representation of tsb_boolean_t </para>
+        </briefdescription>
+        <detaileddescription>
+<para>if in_a is tsb_true_e/TSB_TRUE_cm function returns string &quot;true&quot; if in_a is tsb_false_e/TSB_FALSE_cm function returns returns string &quot;false&quot; if in_a is tsb_unknown_e/TSB_UNKNOWN_cm function returns &quot;unknown&quot;</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>const char* pointer to string representing the value </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="393" column="12" bodyfile="src/ThreeStateBool.c" bodystart="393" bodyend="410"/>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" compoundref="ThreeStateBool_8h" startline="100">tsb_false_e</references>
+        <references refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" compoundref="ThreeStateBool_8h" startline="104">tsb_true_e</references>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1a10221f7ae8289ac55956d7c9fa5756e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_xnor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_xnor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical XNOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) XNOR B(f) -&gt; RET(t)</para>
+<para>A(f) XNOR B(u) -&gt; RET(u)</para>
+<para>A(f) XNOR B(t) -&gt; RET(f)</para>
+<para>A(u) XNOR B(f) -&gt; RET(u)</para>
+<para>A(u) XNOR B(u) -&gt; RET(u)</para>
+<para>A(u) XNOR B(t) -&gt; RET(u)</para>
+<para>A(t) XNOR B(f) -&gt; RET(f)</para>
+<para>A(t) XNOR B(u) -&gt; RET(u)</para>
+<para>A(t) XNOR B(t) -&gt; RET(t)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="325" column="15" bodyfile="src/ThreeStateBool.c" bodystart="325" bodyend="328"/>
+      </memberdef>
+      <memberdef kind="function" id="ThreeStateBool_8c_1ab8750411d5ba17184942993d7a24476f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>tsb_boolean_t</type>
+        <definition>tsb_boolean_t tsb_xor_f</definition>
+        <argsstring>(const tsb_boolean_t in_a, const tsb_boolean_t in_b)</argsstring>
+        <name>tsb_xor_f</name>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_a</declname>
+        </param>
+        <param>
+          <type>const tsb_boolean_t</type>
+          <declname>in_b</declname>
+        </param>
+        <briefdescription>
+<para>Function return logical XOR of input parameters A and B. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Complies with truth table:</para>
+<para>A(f) XOR B(f) -&gt; RET(f)</para>
+<para>A(f) XOR B(u) -&gt; RET(u)</para>
+<para>A(f) XOR B(t) -&gt; RET(t)</para>
+<para>A(u) XOR B(f) -&gt; RET(u)</para>
+<para>A(u) XOR B(u) -&gt; RET(u)</para>
+<para>A(u) XOR B(t) -&gt; RET(u)</para>
+<para>A(t) XOR B(f) -&gt; RET(t)</para>
+<para>A(t) XOR B(u) -&gt; RET(u)</para>
+<para>A(t) XOR B(t) -&gt; RET(f)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in_a</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter A </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>in_b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input parameter B </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>tsb_boolean_t resulting safe-bool value as normalized value - i.e. 0x55 (true), 0xAA (false), 0x00 (unknown) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.c" line="320" column="15" bodyfile="src/ThreeStateBool.c" bodystart="320" bodyend="323"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>ThreeStateBool.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>ThreeStateBool<sp/>-<sp/>Safe<sp/>Boolean<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>ThreeStateBool<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>ThreeStateBool<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>ThreeStateBool.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ThreeStateBool_8h" kindref="compound">ThreeStateBool.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_SET_ERROR_AB_fm(IN_A,<sp/>IN_B,<sp/>OUT_ERROR)<sp/>\</highlight></codeline>
+<codeline lineno="31"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>if<sp/>(OUT_ERROR<sp/>!=<sp/>((void*)0))<sp/>\</highlight></codeline>
+<codeline lineno="32"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="33"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*OUT_ERROR<sp/>=<sp/>TSB_BOTH_OPERANDS_KNOWN_MASK_cm;<sp/>\</highlight></codeline>
+<codeline lineno="34"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(TSB_IS_UNKNOWN_fm(IN_A))<sp/>\</highlight></codeline>
+<codeline lineno="35"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="36"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*OUT_ERROR<sp/>|=<sp/>TSB_OPERAND_A_UNKNOWN_MASK_cm;<sp/>\</highlight></codeline>
+<codeline lineno="37"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="38"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(TSB_IS_UNKNOWN_fm(IN_B))<sp/>\</highlight></codeline>
+<codeline lineno="39"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="40"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*OUT_ERROR<sp/>|=<sp/>TSB_OPERAND_B_UNKNOWN_MASK_cm;<sp/>\</highlight></codeline>
+<codeline lineno="41"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="42"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_SET_ERROR_A_fm(IN_A,<sp/>OUT_ERROR)<sp/>\</highlight></codeline>
+<codeline lineno="51"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>if<sp/>(OUT_ERROR<sp/>!=<sp/>((void*)0))<sp/>\</highlight></codeline>
+<codeline lineno="52"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="53"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*OUT_ERROR<sp/>=<sp/>TSB_BOTH_OPERANDS_KNOWN_MASK_cm;<sp/>\</highlight></codeline>
+<codeline lineno="54"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(TSB_IS_UNKNOWN_fm(IN_A))<sp/>\</highlight></codeline>
+<codeline lineno="55"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="56"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*OUT_ERROR<sp/>|=<sp/>TSB_OPERAND_A_UNKNOWN_MASK_cm;<sp/>\</highlight></codeline>
+<codeline lineno="57"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="58"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_EQ_fm(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="67"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="68"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="69"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="70"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="71"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="72"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="73"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="74"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="75"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_NOT_fm(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="84"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="85"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="86"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="87"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="88"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="89"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="90"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="91"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="92"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_AND_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="102"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="103"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="104"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="105"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="106"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="107"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="108"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="109"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="110"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="111"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="112"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="113"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="114"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="115"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="116"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="117"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="118"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="119"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="120"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="121"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="122"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="123"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="124"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_NAND_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="134"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="135"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="136"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="137"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="138"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="139"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="140"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="141"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="142"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="143"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="144"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="145"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="146"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="147"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="148"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="149"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="150"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="151"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="152"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="153"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="154"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="155"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="156"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_OR_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="166"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="167"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="168"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="169"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="170"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="171"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="172"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="173"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="174"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="175"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="176"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="177"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="178"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="179"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="180"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="181"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="182"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="183"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="184"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="185"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="186"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="187"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="188"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197" refid="ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_NOR_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="198"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="199"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="200"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="201"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="202"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="203"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="204"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="205"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="206"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="207"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="208"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="209"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="210"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="211"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="212"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="213"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="214"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="215"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="216"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="217"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="218"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="219"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="220"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229" refid="ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_XOR_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="230"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="231"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="232"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="233"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="234"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="235"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="236"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="237"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="238"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="239"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="240"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="241"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="242"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="243"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="244"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="245"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="246"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="247"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="248"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="249"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="250"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="251"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="252"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="253"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="254"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="263" refid="ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TSB_XNOR_fm(IN_A,<sp/>IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="264"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>switch<sp/>(IN_A)<sp/>\</highlight></codeline>
+<codeline lineno="265"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="266"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="267"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="268"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="269"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="270"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="271"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="272"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="273"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="274"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="275"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="276"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="277"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>switch<sp/>(IN_B)<sp/>\</highlight></codeline>
+<codeline lineno="278"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="279"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_false_e:<sp/>\</highlight></codeline>
+<codeline lineno="280"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_false_e;<sp/>\</highlight></codeline>
+<codeline lineno="281"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>case<sp/>tsb_true_e:<sp/>\</highlight></codeline>
+<codeline lineno="282"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_true_e;<sp/>\</highlight></codeline>
+<codeline lineno="283"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="284"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="285"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/>\</highlight></codeline>
+<codeline lineno="286"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>default:<sp/>\</highlight></codeline>
+<codeline lineno="287"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>tsb_unknown_e;<sp/>\</highlight></codeline>
+<codeline lineno="288"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight></codeline>
+<codeline lineno="290" refid="ThreeStateBool_8c_1a62661c3a9fd7ac595f3fff079d3fd3be" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a62661c3a9fd7ac595f3fff079d3fd3be" kindref="member">tsb_eq_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a)</highlight></codeline>
+<codeline lineno="291"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6" kindref="member">TSB_EQ_fm</ref>(in_a);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight></codeline>
+<codeline lineno="295" refid="ThreeStateBool_8c_1a1cdf5d4c7c43a51b6513a9df06f89602" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a1cdf5d4c7c43a51b6513a9df06f89602" kindref="member">tsb_not_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a)</highlight></codeline>
+<codeline lineno="296"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f" kindref="member">TSB_NOT_fm</ref>(in_a);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight></codeline>
+<codeline lineno="300" refid="ThreeStateBool_8c_1ae61a22256cab61d42a577b3f82041bec" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1ae61a22256cab61d42a577b3f82041bec" kindref="member">tsb_and_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="301"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e" kindref="member">TSB_AND_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="303"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305" refid="ThreeStateBool_8c_1a7e7bcac406b1e1261361455cfba98427" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a7e7bcac406b1e1261361455cfba98427" kindref="member">tsb_nand_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="306"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab" kindref="member">TSB_NAND_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="308"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight></codeline>
+<codeline lineno="310" refid="ThreeStateBool_8c_1aa400bfc44dac9d0ec19420006924e273" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1aa400bfc44dac9d0ec19420006924e273" kindref="member">tsb_or_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="311"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140" kindref="member">TSB_OR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="313"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight></codeline>
+<codeline lineno="315" refid="ThreeStateBool_8c_1af804f1be522100603477f0c77c03ad0e" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1af804f1be522100603477f0c77c03ad0e" kindref="member">tsb_nor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="316"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a" kindref="member">TSB_NOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="318"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"></highlight></codeline>
+<codeline lineno="320" refid="ThreeStateBool_8c_1ab8750411d5ba17184942993d7a24476f" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1ab8750411d5ba17184942993d7a24476f" kindref="member">tsb_xor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="321"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b" kindref="member">TSB_XOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="323"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"></highlight></codeline>
+<codeline lineno="325" refid="ThreeStateBool_8c_1a10221f7ae8289ac55956d7c9fa5756e7" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a10221f7ae8289ac55956d7c9fa5756e7" kindref="member">tsb_xnor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b)</highlight></codeline>
+<codeline lineno="326"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85" kindref="member">TSB_XNOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="328"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"></highlight></codeline>
+<codeline lineno="330" refid="ThreeStateBool_8c_1a86e5e949a08ea2d2ff01c156f1eacd0e" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a86e5e949a08ea2d2ff01c156f1eacd0e" kindref="member">tsb_safeEq_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="331"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84" kindref="member">TSB_SET_ERROR_A_fm</ref>(in_a,<sp/>out_error);</highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a3a88c0b250154b3ab09418dd149b89a6" kindref="member">TSB_EQ_fm</ref>(in_a);</highlight></codeline>
+<codeline lineno="334"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight></codeline>
+<codeline lineno="336" refid="ThreeStateBool_8c_1a8c1a14147f3c5921f68cc78d85d59241" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a8c1a14147f3c5921f68cc78d85d59241" kindref="member">tsb_safeNot_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="337"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a900ade3f9c62854fa3aecaa3b9e81f84" kindref="member">TSB_SET_ERROR_A_fm</ref>(in_a,<sp/>out_error);</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a29ab1307c0f8fae75a86ccd16a2d774f" kindref="member">TSB_NOT_fm</ref>(in_a);</highlight></codeline>
+<codeline lineno="340"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="341"><highlight class="normal"></highlight></codeline>
+<codeline lineno="342" refid="ThreeStateBool_8c_1af40ec8e60e74c8d402dddee582798bad" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1af40ec8e60e74c8d402dddee582798bad" kindref="member">tsb_safeAnd_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="343"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a13a3c667167d49b44a55fc646da2070e" kindref="member">TSB_AND_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="346"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="347"><highlight class="normal"></highlight></codeline>
+<codeline lineno="348" refid="ThreeStateBool_8c_1acccb6c928dc56cf2bb4aa06656f6bb25" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1acccb6c928dc56cf2bb4aa06656f6bb25" kindref="member">tsb_safeNand_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="349"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a184ed8b36f149cae210327266f499cab" kindref="member">TSB_NAND_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="352"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"></highlight></codeline>
+<codeline lineno="354" refid="ThreeStateBool_8c_1aa0fa145c1ad7dd4585a438b863dbb03d" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1aa0fa145c1ad7dd4585a438b863dbb03d" kindref="member">tsb_safeOr_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="355"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="356"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a14b7a495939fdce486e80256e6cc0140" kindref="member">TSB_OR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="358"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="359"><highlight class="normal"></highlight></codeline>
+<codeline lineno="360" refid="ThreeStateBool_8c_1a215ae705cbbd41772ec7e0b765b4ed7a" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a215ae705cbbd41772ec7e0b765b4ed7a" kindref="member">tsb_safeNor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="361"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="362"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1aa1cf9aa9ad42d6a21a5e230f70c4b75a" kindref="member">TSB_NOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="364"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"></highlight></codeline>
+<codeline lineno="366" refid="ThreeStateBool_8c_1a2cadc3a5a5e804dfa08b69e606f7fd3d" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a2cadc3a5a5e804dfa08b69e606f7fd3d" kindref="member">tsb_safeXor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="367"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="368"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="369"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a407625da4c39a75c3b745e7322a3005b" kindref="member">TSB_XOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="370"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="371"><highlight class="normal"></highlight></codeline>
+<codeline lineno="372" refid="ThreeStateBool_8c_1a22bb03f421d42ec59c1e66f03471882f" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a22bb03f421d42ec59c1e66f03471882f" kindref="member">tsb_safeXnor_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_b,<sp/><ref refid="ThreeStateBool_8h_1a259b8c6072cce54a3b9c82352e336a14" kindref="member">tsb_error_t</ref>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>out_error)</highlight></codeline>
+<codeline lineno="373"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="374"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a1ca6c10e14d9a3b64b42cc646aa7dd78" kindref="member">TSB_SET_ERROR_AB_fm</ref>(in_a,<sp/>in_b,<sp/>out_error);</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ThreeStateBool_8c_1a882ef3e77e3380178951dcab8f747d85" kindref="member">TSB_XNOR_fm</ref>(in_a,<sp/>in_b);</highlight></codeline>
+<codeline lineno="376"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="377"><highlight class="normal"></highlight></codeline>
+<codeline lineno="378" refid="ThreeStateBool_8c_1a53e3d093136c3aa067d1a0e371f450e6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8c_1a53e3d093136c3aa067d1a0e371f450e6" kindref="member">tsb_toStdBool_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a)</highlight></codeline>
+<codeline lineno="379"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="380"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(in_a)</highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="382"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>:</highlight></codeline>
+<codeline lineno="383"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a" kindref="member">TSB_STDBOOL_FALSE_cm</ref>;</highlight></codeline>
+<codeline lineno="384"><highlight class="normal"></highlight></codeline>
+<codeline lineno="385"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>:</highlight></codeline>
+<codeline lineno="386"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0" kindref="member">TSB_STDBOOL_TRUE_cm</ref>;</highlight></codeline>
+<codeline lineno="387"><highlight class="normal"></highlight></codeline>
+<codeline lineno="388"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="389"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>((in_a<sp/>==<sp/>0)<sp/>?<sp/><ref refid="ThreeStateBool_8h_1acb6a6c592546b5540690da522b4db78a" kindref="member">TSB_STDBOOL_FALSE_cm</ref><sp/>:<sp/><ref refid="ThreeStateBool_8h_1a05c8ea093ba13d48cb9fc570e92d7dd0" kindref="member">TSB_STDBOOL_TRUE_cm</ref>);</highlight></codeline>
+<codeline lineno="390"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="391"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="392"><highlight class="normal"></highlight></codeline>
+<codeline lineno="393" refid="ThreeStateBool_8c_1a678f51e6a06c30a8c020162191cb2876" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="ThreeStateBool_8c_1a678f51e6a06c30a8c020162191cb2876" kindref="member">tsb_toString_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a)</highlight></codeline>
+<codeline lineno="394"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="395"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>strTrue<sp/>=<sp/><ref refid="ThreeStateBool_8h_1a8b55162690312ace4161581c74592725" kindref="member">TSB_STRING_TRUE_cm</ref>;</highlight></codeline>
+<codeline lineno="396"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>strFalse<sp/>=<sp/><ref refid="ThreeStateBool_8h_1a120f3d8be8ea91b22d36a72b14648663" kindref="member">TSB_STRING_FALSE_cm</ref>;</highlight></codeline>
+<codeline lineno="397"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>strUnknown<sp/>=<sp/><ref refid="ThreeStateBool_8h_1aefbbd62b32fc0f95cc37978bc1f8a090" kindref="member">TSB_STRING_UNKNOWN_cm</ref>;</highlight></codeline>
+<codeline lineno="398"><highlight class="normal"></highlight></codeline>
+<codeline lineno="399"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(in_a)</highlight></codeline>
+<codeline lineno="400"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="401"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>:</highlight></codeline>
+<codeline lineno="402"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>strFalse;</highlight></codeline>
+<codeline lineno="403"><highlight class="normal"></highlight></codeline>
+<codeline lineno="404"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>:</highlight></codeline>
+<codeline lineno="405"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>strTrue;</highlight></codeline>
+<codeline lineno="406"><highlight class="normal"></highlight></codeline>
+<codeline lineno="407"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="408"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>strUnknown;</highlight></codeline>
+<codeline lineno="409"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="410"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="411"><highlight class="normal"></highlight></codeline>
+<codeline lineno="412" refid="ThreeStateBool_8c_1a3fa3df774db40ea9cdd22d9f8dc6ed79" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8c_1a3fa3df774db40ea9cdd22d9f8dc6ed79" kindref="member">tsb_toChar_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tsb_boolean_t<sp/>in_a)</highlight></codeline>
+<codeline lineno="413"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="414"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(in_a)</highlight></codeline>
+<codeline lineno="415"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="416"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>:</highlight></codeline>
+<codeline lineno="417"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929" kindref="member">TSB_CHAR_FALSE_cm</ref>;</highlight></codeline>
+<codeline lineno="418"><highlight class="normal"></highlight></codeline>
+<codeline lineno="419"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>:</highlight></codeline>
+<codeline lineno="420"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e" kindref="member">TSB_CHAR_TRUE_cm</ref>;</highlight></codeline>
+<codeline lineno="421"><highlight class="normal"></highlight></codeline>
+<codeline lineno="422"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="423"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a49ea7981401e68c38ed5517b241e13c5" kindref="member">TSB_CHAR_UNKNOWN_cm</ref>;</highlight></codeline>
+<codeline lineno="424"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="425"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="426"><highlight class="normal"></highlight></codeline>
+<codeline lineno="427" refid="ThreeStateBool_8c_1a49ff7c9059104477af617bbf43158012" refkind="member"><highlight class="normal">tsb_boolean_t<sp/><ref refid="ThreeStateBool_8c_1a49ff7c9059104477af617bbf43158012" kindref="member">tsb_fromChar_f</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>in_c)</highlight></codeline>
+<codeline lineno="428"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="429"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(in_c)</highlight></codeline>
+<codeline lineno="430"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="431"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1abd5a0287ac2c146c1345159bbaf72929" kindref="member">TSB_CHAR_FALSE_cm</ref>:</highlight></codeline>
+<codeline lineno="432"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e" kindref="member">tsb_false_e</ref>;</highlight></codeline>
+<codeline lineno="433"><highlight class="normal"></highlight></codeline>
+<codeline lineno="434"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1af10fd6251baed7e57ce50d3c6afe582e" kindref="member">TSB_CHAR_TRUE_cm</ref>:</highlight></codeline>
+<codeline lineno="435"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce" kindref="member">tsb_true_e</ref>;</highlight></codeline>
+<codeline lineno="436"><highlight class="normal"></highlight></codeline>
+<codeline lineno="437"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="438"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ThreeStateBool_8h_1a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4" kindref="member">tsb_unknown_e</ref>;</highlight></codeline>
+<codeline lineno="439"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="440"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="441"><highlight class="normal"></highlight></codeline>
+<codeline lineno="442" refid="ThreeStateBool_8c_1ad0410a9df4c7b32a644f560e58b8b40a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structtsb__version__s" kindref="compound">tsb_version_s</ref>*<sp/><ref refid="ThreeStateBool_8c_1ad0410a9df4c7b32a644f560e58b8b40a" kindref="member">tsb_getVersion_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="443"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="444"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structtsb__version__s" kindref="compound">tsb_version_s</ref><sp/>version<sp/>=<sp/><ref refid="ThreeStateBool_8h_1a747884f5be92b0d908b2b3ad7fd8faeb" kindref="member">TSB_VERSION_INITIALIZER_cm</ref>;</highlight></codeline>
+<codeline lineno="445"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>&amp;version;</highlight></codeline>
+<codeline lineno="446"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="447"><highlight class="normal"></highlight></codeline>
+<codeline lineno="448" refid="ThreeStateBool_8c_1ae22fc8e6116326d595dfe512be544dd7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="ThreeStateBool_8c_1ae22fc8e6116326d595dfe512be544dd7" kindref="member">tsb_getVersionStr_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="449"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="450"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>version<sp/>=<sp/><ref refid="ThreeStateBool_8h_1a4cb730daf41812d897af72268b53cd26" kindref="member">TSB_VERSION_STRING_cm</ref>;</highlight></codeline>
+<codeline lineno="451"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>version;</highlight></codeline>
+<codeline lineno="452"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/ThreeStateBool.c"/>
+  </compounddef>
+</doxygen>

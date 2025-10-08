@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structtsb__version__s" kind="struct" language="C++" prot="public">
+    <compoundname>tsb_version_s</compoundname>
+    <includes refid="ThreeStateBool_8h" local="yes">ThreeStateBool.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structtsb__version__s_1ac8947941479c38403a09c14a60b03f01" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int major</definition>
+        <argsstring></argsstring>
+        <name>major</name>
+        <qualifiedname>tsb_version_s::major</qualifiedname>
+        <briefdescription>
+<para>major release; no backwards compatibility </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.h" line="48" column="9" bodyfile="src/ThreeStateBool.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structtsb__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int minor</definition>
+        <argsstring></argsstring>
+        <name>minor</name>
+        <qualifiedname>tsb_version_s::minor</qualifiedname>
+        <briefdescription>
+<para>minor release; backward compatibility guaranteed </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.h" line="50" column="9" bodyfile="src/ThreeStateBool.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structtsb__version__s_1a48843924eb2b9ecec5a10291d3588966" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int patch</definition>
+        <argsstring></argsstring>
+        <name>patch</name>
+        <qualifiedname>tsb_version_s::patch</qualifiedname>
+        <briefdescription>
+<para>fix of functionality; no functionality changed beside the fix </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.h" line="52" column="9" bodyfile="src/ThreeStateBool.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structtsb__version__s_1a6b42544b6b9bc54463c81e7290141ab4" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int revision</definition>
+        <argsstring></argsstring>
+        <name>revision</name>
+        <qualifiedname>tsb_version_s::revision</qualifiedname>
+        <briefdescription>
+<para>no changes in core functionality </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ThreeStateBool.h" line="54" column="9" bodyfile="src/ThreeStateBool.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>canonical version description </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>tsb_version_s</label>
+        <link refid="structtsb__version__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/ThreeStateBool.h" line="45" column="1" bodyfile="src/ThreeStateBool.h" bodystart="46" bodyend="55"/>
+    <listofallmembers>
+      <member refid="structtsb__version__s_1ac8947941479c38403a09c14a60b03f01" prot="public" virt="non-virtual"><scope>tsb_version_s</scope><name>major</name></member>
+      <member refid="structtsb__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" prot="public" virt="non-virtual"><scope>tsb_version_s</scope><name>minor</name></member>
+      <member refid="structtsb__version__s_1a48843924eb2b9ecec5a10291d3588966" prot="public" virt="non-virtual"><scope>tsb_version_s</scope><name>patch</name></member>
+      <member refid="structtsb__version__s_1a6b42544b6b9bc54463c81e7290141ab4" prot="public" virt="non-virtual"><scope>tsb_version_s</scope><name>revision</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

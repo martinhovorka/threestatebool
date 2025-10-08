@@ -1,0 +1,1639 @@
+\doxysection{src/\+Three\+State\+Bool.c File Reference}
+\hypertarget{ThreeStateBool_8c}{}\label{ThreeStateBool_8c}\index{src/ThreeStateBool.c@{src/ThreeStateBool.c}}
+{\ttfamily \#include "{}Three\+State\+Bool.\+h"{}}\newline
+Include dependency graph for Three\+State\+Bool.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=197pt]{ThreeStateBool_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a13a3c667167d49b44a55fc646da2070e}{TSB\+\_\+\+AND\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic AND \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a3a88c0b250154b3ab09418dd149b89a6}{TSB\+\_\+\+EQ\+\_\+fm}}(IN\+\_\+A)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic EQ \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a184ed8b36f149cae210327266f499cab}{TSB\+\_\+\+NAND\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic NAND \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_aa1cf9aa9ad42d6a21a5e230f70c4b75a}{TSB\+\_\+\+NOR\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic NOR \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a29ab1307c0f8fae75a86ccd16a2d774f}{TSB\+\_\+\+NOT\+\_\+fm}}(IN\+\_\+A)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic NOT \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a14b7a495939fdce486e80256e6cc0140}{TSB\+\_\+\+OR\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic OR \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a900ade3f9c62854fa3aecaa3b9e81f84}{TSB\+\_\+\+SET\+\_\+\+ERROR\+\_\+\+A\+\_\+fm}}(IN\+\_\+A,  OUT\+\_\+\+ERROR)
+\begin{DoxyCompactList}\small\item\em macro implementation of setting of error masks for input parameter A \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\+\_\+\+SET\+\_\+\+ERROR\+\_\+\+AB\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B,  OUT\+\_\+\+ERROR)
+\begin{DoxyCompactList}\small\item\em macro implementation of setting of error masks for input parameters A and B \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a882ef3e77e3380178951dcab8f747d85}{TSB\+\_\+\+XNOR\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic XNOR \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{ThreeStateBool_8c_a407625da4c39a75c3b745e7322a3005b}{TSB\+\_\+\+XOR\+\_\+fm}}(IN\+\_\+A,  IN\+\_\+B)
+\begin{DoxyCompactList}\small\item\em macro implementation of logic XOR \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_ae61a22256cab61d42a577b3f82041bec}{tsb\+\_\+and\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical AND of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a62661c3a9fd7ac595f3fff079d3fd3be}{tsb\+\_\+eq\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a)
+\begin{DoxyCompactList}\small\item\em Function returns input parameter A (normalized to 0x\+AA, 0, 0x55) \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a49ff7c9059104477af617bbf43158012}{tsb\+\_\+from\+Char\+\_\+f}} (const char in\+\_\+c)
+\begin{DoxyCompactList}\small\item\em function transforms character to tsb\+\_\+boolean\+\_\+t value \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{ThreeStateBool_8h_structtsb__version__s}{tsb\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ThreeStateBool_8c_ad0410a9df4c7b32a644f560e58b8b40a}{tsb\+\_\+get\+Version\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em function returns pointer to version structure \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ThreeStateBool_8c_ae22fc8e6116326d595dfe512be544dd7}{tsb\+\_\+get\+Version\+Str\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em returns pointer to version null-\/terminated version string \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a7e7bcac406b1e1261361455cfba98427}{tsb\+\_\+nand\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical NAND of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_af804f1be522100603477f0c77c03ad0e}{tsb\+\_\+nor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical NOR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a1cdf5d4c7c43a51b6513a9df06f89602}{tsb\+\_\+not\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a)
+\begin{DoxyCompactList}\small\item\em Function returns negation of input parameter A. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_aa400bfc44dac9d0ec19420006924e273}{tsb\+\_\+or\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical OR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_af40ec8e60e74c8d402dddee582798bad}{tsb\+\_\+safe\+And\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical AND of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a86e5e949a08ea2d2ff01c156f1eacd0e}{tsb\+\_\+safe\+Eq\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function returns input parameter A (normalized to 0x\+AA, 0, 0x55) \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_acccb6c928dc56cf2bb4aa06656f6bb25}{tsb\+\_\+safe\+Nand\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical NAND of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a215ae705cbbd41772ec7e0b765b4ed7a}{tsb\+\_\+safe\+Nor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical NOR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a8c1a14147f3c5921f68cc78d85d59241}{tsb\+\_\+safe\+Not\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function returns negation of input parameter A. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_aa0fa145c1ad7dd4585a438b863dbb03d}{tsb\+\_\+safe\+Or\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical OR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a22bb03f421d42ec59c1e66f03471882f}{tsb\+\_\+safe\+Xnor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical XNOR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a2cadc3a5a5e804dfa08b69e606f7fd3d}{tsb\+\_\+safe\+Xor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b, \mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const out\+\_\+error)
+\begin{DoxyCompactList}\small\item\em Function return logical XOR of input parameters A and B. \end{DoxyCompactList}\item 
+char \mbox{\hyperlink{ThreeStateBool_8c_a3fa3df774db40ea9cdd22d9f8dc6ed79}{tsb\+\_\+to\+Char\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a)
+\begin{DoxyCompactList}\small\item\em char representation of tsb\+\_\+boolean\+\_\+t \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{ThreeStateBool_8c_a53e3d093136c3aa067d1a0e371f450e6}{tsb\+\_\+to\+Std\+Bool\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a)
+\begin{DoxyCompactList}\small\item\em function transforms tsb\+\_\+boolean\+\_\+t to standard boolean representation \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ThreeStateBool_8c_a678f51e6a06c30a8c020162191cb2876}{tsb\+\_\+to\+String\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a)
+\begin{DoxyCompactList}\small\item\em string representation of tsb\+\_\+boolean\+\_\+t \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_a10221f7ae8289ac55956d7c9fa5756e7}{tsb\+\_\+xnor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical XNOR of input parameters A and B. \end{DoxyCompactList}\item 
+tsb\+\_\+boolean\+\_\+t \mbox{\hyperlink{ThreeStateBool_8c_ab8750411d5ba17184942993d7a24476f}{tsb\+\_\+xor\+\_\+f}} (const tsb\+\_\+boolean\+\_\+t in\+\_\+a, const tsb\+\_\+boolean\+\_\+t in\+\_\+b)
+\begin{DoxyCompactList}\small\item\em Function return logical XOR of input parameters A and B. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{ThreeStateBool_8c_a13a3c667167d49b44a55fc646da2070e}\label{ThreeStateBool_8c_a13a3c667167d49b44a55fc646da2070e} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_AND\_fm@{TSB\_AND\_fm}}
+\index{TSB\_AND\_fm@{TSB\_AND\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_AND\_fm}{TSB\_AND\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+AND\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic AND 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00103\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00104\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00124\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a3a88c0b250154b3ab09418dd149b89a6}\label{ThreeStateBool_8c_a3a88c0b250154b3ab09418dd149b89a6} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_EQ\_fm@{TSB\_EQ\_fm}}
+\index{TSB\_EQ\_fm@{TSB\_EQ\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_EQ\_fm}{TSB\_EQ\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+EQ\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic EQ 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00068\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00075\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a184ed8b36f149cae210327266f499cab}\label{ThreeStateBool_8c_a184ed8b36f149cae210327266f499cab} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_NAND\_fm@{TSB\_NAND\_fm}}
+\index{TSB\_NAND\_fm@{TSB\_NAND\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_NAND\_fm}{TSB\_NAND\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+NAND\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic NAND 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00135\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00152\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00155\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00156\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_aa1cf9aa9ad42d6a21a5e230f70c4b75a}\label{ThreeStateBool_8c_aa1cf9aa9ad42d6a21a5e230f70c4b75a} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_NOR\_fm@{TSB\_NOR\_fm}}
+\index{TSB\_NOR\_fm@{TSB\_NOR\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_NOR\_fm}{TSB\_NOR\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+NOR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic NOR 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00199\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00200\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00204\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00206\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00210\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00211\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00212\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00213\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00214\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00215\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00216\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00217\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00218\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00219\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00220\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a29ab1307c0f8fae75a86ccd16a2d774f}\label{ThreeStateBool_8c_a29ab1307c0f8fae75a86ccd16a2d774f} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_NOT\_fm@{TSB\_NOT\_fm}}
+\index{TSB\_NOT\_fm@{TSB\_NOT\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_NOT\_fm}{TSB\_NOT\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+NOT\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic NOT 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00085\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00092\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a14b7a495939fdce486e80256e6cc0140}\label{ThreeStateBool_8c_a14b7a495939fdce486e80256e6cc0140} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_OR\_fm@{TSB\_OR\_fm}}
+\index{TSB\_OR\_fm@{TSB\_OR\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_OR\_fm}{TSB\_OR\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+OR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic OR 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00167\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00168\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00178\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00180\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00181\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00182\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00185\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00188\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a900ade3f9c62854fa3aecaa3b9e81f84}\label{ThreeStateBool_8c_a900ade3f9c62854fa3aecaa3b9e81f84} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_SET\_ERROR\_A\_fm@{TSB\_SET\_ERROR\_A\_fm}}
+\index{TSB\_SET\_ERROR\_A\_fm@{TSB\_SET\_ERROR\_A\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_SET\_ERROR\_A\_fm}{TSB\_SET\_ERROR\_A\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+SET\+\_\+\+ERROR\+\_\+\+A\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{OUT\+\_\+\+ERROR }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (OUT\_ERROR\ !=\ ((\textcolor{keywordtype}{void}*)0))\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ *OUT\_ERROR\ =\ \mbox{\hyperlink{ThreeStateBool_8h_acc0b4eeeace12946933441c65c2d9c92}{TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_A))\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_ad18e9459d0509e1534d224952046e4cc}{TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of setting of error masks for input parameter A 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em OUT\+\_\+\+ERROR} & pointer to output mask for signalling errors \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00052\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ *OUT\_ERROR\ =\ \mbox{\hyperlink{ThreeStateBool_8h_acc0b4eeeace12946933441c65c2d9c92}{TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_A))\ \(\backslash\)}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_ad18e9459d0509e1534d224952046e4cc}{TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00058\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}\label{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_SET\_ERROR\_AB\_fm@{TSB\_SET\_ERROR\_AB\_fm}}
+\index{TSB\_SET\_ERROR\_AB\_fm@{TSB\_SET\_ERROR\_AB\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_SET\_ERROR\_AB\_fm}{TSB\_SET\_ERROR\_AB\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+SET\+\_\+\+ERROR\+\_\+\+AB\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B,  }\item[{}]{OUT\+\_\+\+ERROR }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (OUT\_ERROR\ !=\ ((\textcolor{keywordtype}{void}*)0))\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ *OUT\_ERROR\ =\ \mbox{\hyperlink{ThreeStateBool_8h_acc0b4eeeace12946933441c65c2d9c92}{TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_A))\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_ad18e9459d0509e1534d224952046e4cc}{TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_B))\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_a027e2d1b88faa95e850476161f868193}{TSB\_OPERAND\_B\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of setting of error masks for input parameters A and B 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+{\em OUT\+\_\+\+ERROR} & pointer to output mask for signalling errors \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00032\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ *OUT\_ERROR\ =\ \mbox{\hyperlink{ThreeStateBool_8h_acc0b4eeeace12946933441c65c2d9c92}{TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_A))\ \(\backslash\)}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_ad18e9459d0509e1534d224952046e4cc}{TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ if\ (\mbox{\hyperlink{ThreeStateBool_8h_a3354437848948f3b34d227132b385c20}{TSB\_IS\_UNKNOWN\_fm}}(IN\_B))\ \(\backslash\)}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ *OUT\_ERROR\ |=\ \mbox{\hyperlink{ThreeStateBool_8h_a027e2d1b88faa95e850476161f868193}{TSB\_OPERAND\_B\_UNKNOWN\_MASK\_cm}};\ \(\backslash\)}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00042\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a882ef3e77e3380178951dcab8f747d85}\label{ThreeStateBool_8c_a882ef3e77e3380178951dcab8f747d85} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_XNOR\_fm@{TSB\_XNOR\_fm}}
+\index{TSB\_XNOR\_fm@{TSB\_XNOR\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_XNOR\_fm}{TSB\_XNOR\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+XNOR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic XNOR 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00265\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00266\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00267\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00268\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00269\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00270\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00271\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00272\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00273\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00274\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00275\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00276\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00277\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00278\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00279\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00280\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00281\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00282\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00283\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00284\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00285\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00286\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00287\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00288\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a407625da4c39a75c3b745e7322a3005b}\label{ThreeStateBool_8c_a407625da4c39a75c3b745e7322a3005b} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!TSB\_XOR\_fm@{TSB\_XOR\_fm}}
+\index{TSB\_XOR\_fm@{TSB\_XOR\_fm}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{TSB\_XOR\_fm}{TSB\_XOR\_fm}}
+{\footnotesize\ttfamily \#define TSB\+\_\+\+XOR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{IN\+\_\+A,  }\item[{}]{IN\+\_\+B }\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{switch}\ (IN\_A)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+macro implementation of logic XOR 
+
+
+\begin{DoxyParams}{Parameters}
+{\em IN\+\_\+A} & input parameter A \\
+\hline
+{\em IN\+\_\+B} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t as a resulting value for function 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00231\ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00232\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00233\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00234\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00235\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00236\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00237\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00238\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00239\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00240\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00241\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00242\ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00243\ \ \ \ \ \ \ \ \ switch\ (IN\_B)\ \(\backslash\)}
+\DoxyCodeLine{00244\ \ \ \ \ \ \ \ \ \{\ \(\backslash\)}
+\DoxyCodeLine{00245\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00246\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00247\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:\ \(\backslash\)}
+\DoxyCodeLine{00248\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00249\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00250\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00251\ \ \ \ \ \ \ \ \ \}\ \(\backslash\)}
+\DoxyCodeLine{00252\ \ \ \ \ \textcolor{keywordflow}{default}:\ \(\backslash\)}
+\DoxyCodeLine{00253\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};\ \(\backslash\)}
+\DoxyCodeLine{00254\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{ThreeStateBool_8c_ae61a22256cab61d42a577b3f82041bec}\label{ThreeStateBool_8c_ae61a22256cab61d42a577b3f82041bec} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_and\_f@{tsb\_and\_f}}
+\index{tsb\_and\_f@{tsb\_and\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_and\_f()}{tsb\_and\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+and\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical AND of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) AND B(u) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) AND B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) AND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) AND B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) AND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) AND B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00301\ \{}
+\DoxyCodeLine{00302\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a13a3c667167d49b44a55fc646da2070e}{TSB\_AND\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00303\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a62661c3a9fd7ac595f3fff079d3fd3be}\label{ThreeStateBool_8c_a62661c3a9fd7ac595f3fff079d3fd3be} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_eq\_f@{tsb\_eq\_f}}
+\index{tsb\_eq\_f@{tsb\_eq\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_eq\_f()}{tsb\_eq\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+eq\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a }\end{DoxyParamCaption})}
+
+
+
+Function returns input parameter A (normalized to 0x\+AA, 0, 0x55) 
+
+Complies with truth table\+:
+
+EQ A(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+EQ A(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+EQ A(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00291\ \{}
+\DoxyCodeLine{00292\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a3a88c0b250154b3ab09418dd149b89a6}{TSB\_EQ\_fm}}(in\_a);}
+\DoxyCodeLine{00293\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a49ff7c9059104477af617bbf43158012}\label{ThreeStateBool_8c_a49ff7c9059104477af617bbf43158012} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_fromChar\_f@{tsb\_fromChar\_f}}
+\index{tsb\_fromChar\_f@{tsb\_fromChar\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_fromChar\_f()}{tsb\_fromChar\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+from\+Char\+\_\+f (\begin{DoxyParamCaption}\item[{const char}]{in\+\_\+c }\end{DoxyParamCaption})}
+
+
+
+function transforms character to tsb\+\_\+boolean\+\_\+t value 
+
+if character is \textquotesingle{}t\textquotesingle{}, function returns tsb\+\_\+true\+\_\+e/\+TSB\+\_\+\+TRUE\+\_\+cm if character is \textquotesingle{}f\textquotesingle{}, function returns tsb\+\_\+false\+\_\+e/\+TSB\+\_\+\+FALSE\+\_\+cm in all other case function returns tsb\+\_\+unknown\+\_\+e/\+TSB\+\_\+\+UNKNOWN\+\_\+cm
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+c} & input character \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t tsb\+\_\+true\+\_\+e/\+TSB\+\_\+\+TRUE\+\_\+cm; tsb\+\_\+false\+\_\+e/\+TSB\+\_\+\+FALSE\+\_\+cm; tsb\+\_\+unknown\+\_\+e/\+TSB\+\_\+\+UNKNOWN\+\_\+cm 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00428\ \{}
+\DoxyCodeLine{00429\ \ \ \ \ \textcolor{keywordflow}{switch}\ (in\_c)}
+\DoxyCodeLine{00430\ \ \ \ \ \{}
+\DoxyCodeLine{00431\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_abd5a0287ac2c146c1345159bbaf72929}{TSB\_CHAR\_FALSE\_cm}}:}
+\DoxyCodeLine{00432\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}};}
+\DoxyCodeLine{00433\ }
+\DoxyCodeLine{00434\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_af10fd6251baed7e57ce50d3c6afe582e}{TSB\_CHAR\_TRUE\_cm}}:}
+\DoxyCodeLine{00435\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}};}
+\DoxyCodeLine{00436\ }
+\DoxyCodeLine{00437\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00438\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a6422b93906a14b60dc1944b1e521b8c4}{tsb\_unknown\_e}};}
+\DoxyCodeLine{00439\ \ \ \ \ \}}
+\DoxyCodeLine{00440\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{l00100}{tsb\+\_\+false\+\_\+e}}, \mbox{\hyperlink{l00104}{tsb\+\_\+true\+\_\+e}}, and \mbox{\hyperlink{l00102}{tsb\+\_\+unknown\+\_\+e}}.
+
+\Hypertarget{ThreeStateBool_8c_ad0410a9df4c7b32a644f560e58b8b40a}\label{ThreeStateBool_8c_ad0410a9df4c7b32a644f560e58b8b40a} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_getVersion\_f@{tsb\_getVersion\_f}}
+\index{tsb\_getVersion\_f@{tsb\_getVersion\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_getVersion\_f()}{tsb\_getVersion\_f()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{ThreeStateBool_8h_structtsb__version__s}{tsb\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} tsb\+\_\+get\+Version\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+function returns pointer to version structure 
+
+\begin{DoxyReturn}{Returns}
+const tsb\+\_\+version\+\_\+s\texorpdfstring{$\ast$}{*} pointer to version structure; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00443\ \{}
+\DoxyCodeLine{00444\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \mbox{\hyperlink{ThreeStateBool_8h_structtsb__version__s}{tsb\_version\_s}}\ version\ =\ \mbox{\hyperlink{ThreeStateBool_8h_a747884f5be92b0d908b2b3ad7fd8faeb}{TSB\_VERSION\_INITIALIZER\_cm}};}
+\DoxyCodeLine{00445\ \ \ \ \ \textcolor{keywordflow}{return}\ \&version;}
+\DoxyCodeLine{00446\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_ae22fc8e6116326d595dfe512be544dd7}\label{ThreeStateBool_8c_ae22fc8e6116326d595dfe512be544dd7} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_getVersionStr\_f@{tsb\_getVersionStr\_f}}
+\index{tsb\_getVersionStr\_f@{tsb\_getVersionStr\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_getVersionStr\_f()}{tsb\_getVersionStr\_f()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} tsb\+\_\+get\+Version\+Str\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+returns pointer to version null-\/terminated version string 
+
+\begin{DoxyReturn}{Returns}
+const char\texorpdfstring{$\ast$}{*} pointer to version string; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00449\ \{}
+\DoxyCodeLine{00450\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ version\ =\ \mbox{\hyperlink{ThreeStateBool_8h_a4cb730daf41812d897af72268b53cd26}{TSB\_VERSION\_STRING\_cm}};}
+\DoxyCodeLine{00451\ \ \ \ \ \textcolor{keywordflow}{return}\ version;}
+\DoxyCodeLine{00452\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a7e7bcac406b1e1261361455cfba98427}\label{ThreeStateBool_8c_a7e7bcac406b1e1261361455cfba98427} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_nand\_f@{tsb\_nand\_f}}
+\index{tsb\_nand\_f@{tsb\_nand\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_nand\_f()}{tsb\_nand\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+nand\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical NAND of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00306\ \{}
+\DoxyCodeLine{00307\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a184ed8b36f149cae210327266f499cab}{TSB\_NAND\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00308\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_af804f1be522100603477f0c77c03ad0e}\label{ThreeStateBool_8c_af804f1be522100603477f0c77c03ad0e} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_nor\_f@{tsb\_nor\_f}}
+\index{tsb\_nor\_f@{tsb\_nor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_nor\_f()}{tsb\_nor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+nor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical NOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00316\ \{}
+\DoxyCodeLine{00317\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_aa1cf9aa9ad42d6a21a5e230f70c4b75a}{TSB\_NOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00318\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a1cdf5d4c7c43a51b6513a9df06f89602}\label{ThreeStateBool_8c_a1cdf5d4c7c43a51b6513a9df06f89602} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_not\_f@{tsb\_not\_f}}
+\index{tsb\_not\_f@{tsb\_not\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_not\_f()}{tsb\_not\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+not\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a }\end{DoxyParamCaption})}
+
+
+
+Function returns negation of input parameter A. 
+
+Complies with truth table\+:
+
+NOT A(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+NOT A(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+NOT A(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00296\ \{}
+\DoxyCodeLine{00297\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a29ab1307c0f8fae75a86ccd16a2d774f}{TSB\_NOT\_fm}}(in\_a);}
+\DoxyCodeLine{00298\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_aa400bfc44dac9d0ec19420006924e273}\label{ThreeStateBool_8c_aa400bfc44dac9d0ec19420006924e273} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_or\_f@{tsb\_or\_f}}
+\index{tsb\_or\_f@{tsb\_or\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_or\_f()}{tsb\_or\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+or\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical OR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) OR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) OR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) OR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) OR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(u) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00311\ \{}
+\DoxyCodeLine{00312\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a14b7a495939fdce486e80256e6cc0140}{TSB\_OR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00313\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_af40ec8e60e74c8d402dddee582798bad}\label{ThreeStateBool_8c_af40ec8e60e74c8d402dddee582798bad} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeAnd\_f@{tsb\_safeAnd\_f}}
+\index{tsb\_safeAnd\_f@{tsb\_safeAnd\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeAnd\_f()}{tsb\_safeAnd\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+And\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical AND of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) AND B(u) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) AND B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) AND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) AND B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) AND B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) AND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) AND B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00343\ \{}
+\DoxyCodeLine{00344\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00345\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a13a3c667167d49b44a55fc646da2070e}{TSB\_AND\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00346\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a86e5e949a08ea2d2ff01c156f1eacd0e}\label{ThreeStateBool_8c_a86e5e949a08ea2d2ff01c156f1eacd0e} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeEq\_f@{tsb\_safeEq\_f}}
+\index{tsb\_safeEq\_f@{tsb\_safeEq\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeEq\_f()}{tsb\_safeEq\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Eq\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function returns input parameter A (normalized to 0x\+AA, 0, 0x55) 
+
+Complies with truth table\+:
+
+EQ A(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+EQ A(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+EQ A(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00331\ \{}
+\DoxyCodeLine{00332\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a900ade3f9c62854fa3aecaa3b9e81f84}{TSB\_SET\_ERROR\_A\_fm}}(in\_a,\ out\_error);}
+\DoxyCodeLine{00333\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a3a88c0b250154b3ab09418dd149b89a6}{TSB\_EQ\_fm}}(in\_a);}
+\DoxyCodeLine{00334\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_acccb6c928dc56cf2bb4aa06656f6bb25}\label{ThreeStateBool_8c_acccb6c928dc56cf2bb4aa06656f6bb25} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeNand\_f@{tsb\_safeNand\_f}}
+\index{tsb\_safeNand\_f@{tsb\_safeNand\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeNand\_f()}{tsb\_safeNand\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Nand\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical NAND of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) NAND B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) NAND B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) NAND B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00349\ \{}
+\DoxyCodeLine{00350\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00351\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a184ed8b36f149cae210327266f499cab}{TSB\_NAND\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00352\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a215ae705cbbd41772ec7e0b765b4ed7a}\label{ThreeStateBool_8c_a215ae705cbbd41772ec7e0b765b4ed7a} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeNor\_f@{tsb\_safeNor\_f}}
+\index{tsb\_safeNor\_f@{tsb\_safeNor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeNor\_f()}{tsb\_safeNor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Nor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical NOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(u) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) NOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00361\ \{}
+\DoxyCodeLine{00362\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00363\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_aa1cf9aa9ad42d6a21a5e230f70c4b75a}{TSB\_NOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00364\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a8c1a14147f3c5921f68cc78d85d59241}\label{ThreeStateBool_8c_a8c1a14147f3c5921f68cc78d85d59241} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeNot\_f@{tsb\_safeNot\_f}}
+\index{tsb\_safeNot\_f@{tsb\_safeNot\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeNot\_f()}{tsb\_safeNot\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Not\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function returns negation of input parameter A. 
+
+Complies with truth table\+:
+
+NOT A(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+NOT A(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+NOT A(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00337\ \{}
+\DoxyCodeLine{00338\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a900ade3f9c62854fa3aecaa3b9e81f84}{TSB\_SET\_ERROR\_A\_fm}}(in\_a,\ out\_error);}
+\DoxyCodeLine{00339\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a29ab1307c0f8fae75a86ccd16a2d774f}{TSB\_NOT\_fm}}(in\_a);}
+\DoxyCodeLine{00340\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_aa0fa145c1ad7dd4585a438b863dbb03d}\label{ThreeStateBool_8c_aa0fa145c1ad7dd4585a438b863dbb03d} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeOr\_f@{tsb\_safeOr\_f}}
+\index{tsb\_safeOr\_f@{tsb\_safeOr\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeOr\_f()}{tsb\_safeOr\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Or\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical OR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) OR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) OR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) OR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) OR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(u) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) OR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00355\ \{}
+\DoxyCodeLine{00356\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00357\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a14b7a495939fdce486e80256e6cc0140}{TSB\_OR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00358\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a22bb03f421d42ec59c1e66f03471882f}\label{ThreeStateBool_8c_a22bb03f421d42ec59c1e66f03471882f} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeXnor\_f@{tsb\_safeXnor\_f}}
+\index{tsb\_safeXnor\_f@{tsb\_safeXnor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeXnor\_f()}{tsb\_safeXnor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Xnor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical XNOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00373\ \{}
+\DoxyCodeLine{00374\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00375\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a882ef3e77e3380178951dcab8f747d85}{TSB\_XNOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00376\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a2cadc3a5a5e804dfa08b69e606f7fd3d}\label{ThreeStateBool_8c_a2cadc3a5a5e804dfa08b69e606f7fd3d} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_safeXor\_f@{tsb\_safeXor\_f}}
+\index{tsb\_safeXor\_f@{tsb\_safeXor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_safeXor\_f()}{tsb\_safeXor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+safe\+Xor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b,  }\item[{\mbox{\hyperlink{ThreeStateBool_8h_a259b8c6072cce54a3b9c82352e336a14}{tsb\+\_\+error\+\_\+t}} \texorpdfstring{$\ast$}{*}const}]{out\+\_\+error }\end{DoxyParamCaption})}
+
+
+
+Function return logical XOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+{\em out\+\_\+error} & parameter error mask \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00367\ \{}
+\DoxyCodeLine{00368\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a1ca6c10e14d9a3b64b42cc646aa7dd78}{TSB\_SET\_ERROR\_AB\_fm}}(in\_a,\ in\_b,\ out\_error);}
+\DoxyCodeLine{00369\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a407625da4c39a75c3b745e7322a3005b}{TSB\_XOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00370\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_a3fa3df774db40ea9cdd22d9f8dc6ed79}\label{ThreeStateBool_8c_a3fa3df774db40ea9cdd22d9f8dc6ed79} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_toChar\_f@{tsb\_toChar\_f}}
+\index{tsb\_toChar\_f@{tsb\_toChar\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_toChar\_f()}{tsb\_toChar\_f()}}
+{\footnotesize\ttfamily char tsb\+\_\+to\+Char\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a }\end{DoxyParamCaption})}
+
+
+
+char representation of tsb\+\_\+boolean\+\_\+t 
+
+if in\+\_\+a is tsb\+\_\+true\+\_\+e/\+TSB\+\_\+\+TRUE\+\_\+cm function returns char "{}t"{} if in\+\_\+a is tsb\+\_\+false\+\_\+e/\+TSB\+\_\+\+FALSE\+\_\+cm function returns returns char "{}f"{} if in\+\_\+a is tsb\+\_\+unknown\+\_\+e/\+TSB\+\_\+\+UNKNOWN\+\_\+cm function returns char "{}u"{}
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+char printable character 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00413\ \{}
+\DoxyCodeLine{00414\ \ \ \ \ \textcolor{keywordflow}{switch}\ (in\_a)}
+\DoxyCodeLine{00415\ \ \ \ \ \{}
+\DoxyCodeLine{00416\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:}
+\DoxyCodeLine{00417\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_abd5a0287ac2c146c1345159bbaf72929}{TSB\_CHAR\_FALSE\_cm}};}
+\DoxyCodeLine{00418\ }
+\DoxyCodeLine{00419\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:}
+\DoxyCodeLine{00420\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_af10fd6251baed7e57ce50d3c6afe582e}{TSB\_CHAR\_TRUE\_cm}};}
+\DoxyCodeLine{00421\ }
+\DoxyCodeLine{00422\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00423\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a49ea7981401e68c38ed5517b241e13c5}{TSB\_CHAR\_UNKNOWN\_cm}};}
+\DoxyCodeLine{00424\ \ \ \ \ \}}
+\DoxyCodeLine{00425\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{l00100}{tsb\+\_\+false\+\_\+e}}, and \mbox{\hyperlink{l00104}{tsb\+\_\+true\+\_\+e}}.
+
+\Hypertarget{ThreeStateBool_8c_a53e3d093136c3aa067d1a0e371f450e6}\label{ThreeStateBool_8c_a53e3d093136c3aa067d1a0e371f450e6} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_toStdBool\_f@{tsb\_toStdBool\_f}}
+\index{tsb\_toStdBool\_f@{tsb\_toStdBool\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_toStdBool\_f()}{tsb\_toStdBool\_f()}}
+{\footnotesize\ttfamily int tsb\+\_\+to\+Std\+Bool\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a }\end{DoxyParamCaption})}
+
+
+
+function transforms tsb\+\_\+boolean\+\_\+t to standard boolean representation 
+
+if in\+\_\+a is tsb\+\_\+true\+\_\+e/\+TSB\+\_\+\+TRUE\+\_\+cm function returns 1 if in\+\_\+a is tsb\+\_\+false\+\_\+e/\+TSB\+\_\+\+FALSE\+\_\+cm function returns 0 if in\+\_\+a is tsb\+\_\+unknown\+\_\+e/\+TSB\+\_\+\+UNKNOWN\+\_\+cm function returns 0 if in\+\_\+a is 0 or 1 if in\+\_\+a is non-\/zero
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int 0 as false; 1 as true 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00379\ \{}
+\DoxyCodeLine{00380\ \ \ \ \ \textcolor{keywordflow}{switch}\ (in\_a)}
+\DoxyCodeLine{00381\ \ \ \ \ \{}
+\DoxyCodeLine{00382\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:}
+\DoxyCodeLine{00383\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_acb6a6c592546b5540690da522b4db78a}{TSB\_STDBOOL\_FALSE\_cm}};}
+\DoxyCodeLine{00384\ }
+\DoxyCodeLine{00385\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:}
+\DoxyCodeLine{00386\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{ThreeStateBool_8h_a05c8ea093ba13d48cb9fc570e92d7dd0}{TSB\_STDBOOL\_TRUE\_cm}};}
+\DoxyCodeLine{00387\ }
+\DoxyCodeLine{00388\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00389\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ((in\_a\ ==\ 0)\ ?\ \mbox{\hyperlink{ThreeStateBool_8h_acb6a6c592546b5540690da522b4db78a}{TSB\_STDBOOL\_FALSE\_cm}}\ :\ \mbox{\hyperlink{ThreeStateBool_8h_a05c8ea093ba13d48cb9fc570e92d7dd0}{TSB\_STDBOOL\_TRUE\_cm}});}
+\DoxyCodeLine{00390\ \ \ \ \ \}}
+\DoxyCodeLine{00391\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{l00100}{tsb\+\_\+false\+\_\+e}}, and \mbox{\hyperlink{l00104}{tsb\+\_\+true\+\_\+e}}.
+
+\Hypertarget{ThreeStateBool_8c_a678f51e6a06c30a8c020162191cb2876}\label{ThreeStateBool_8c_a678f51e6a06c30a8c020162191cb2876} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_toString\_f@{tsb\_toString\_f}}
+\index{tsb\_toString\_f@{tsb\_toString\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_toString\_f()}{tsb\_toString\_f()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} tsb\+\_\+to\+String\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a }\end{DoxyParamCaption})}
+
+
+
+string representation of tsb\+\_\+boolean\+\_\+t 
+
+if in\+\_\+a is tsb\+\_\+true\+\_\+e/\+TSB\+\_\+\+TRUE\+\_\+cm function returns string "{}true"{} if in\+\_\+a is tsb\+\_\+false\+\_\+e/\+TSB\+\_\+\+FALSE\+\_\+cm function returns returns string "{}false"{} if in\+\_\+a is tsb\+\_\+unknown\+\_\+e/\+TSB\+\_\+\+UNKNOWN\+\_\+cm function returns "{}unknown"{}
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const char\texorpdfstring{$\ast$}{*} pointer to string representing the value 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00394\ \{}
+\DoxyCodeLine{00395\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ strTrue\ =\ \mbox{\hyperlink{ThreeStateBool_8h_a8b55162690312ace4161581c74592725}{TSB\_STRING\_TRUE\_cm}};}
+\DoxyCodeLine{00396\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ strFalse\ =\ \mbox{\hyperlink{ThreeStateBool_8h_a120f3d8be8ea91b22d36a72b14648663}{TSB\_STRING\_FALSE\_cm}};}
+\DoxyCodeLine{00397\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ strUnknown\ =\ \mbox{\hyperlink{ThreeStateBool_8h_aefbbd62b32fc0f95cc37978bc1f8a090}{TSB\_STRING\_UNKNOWN\_cm}};}
+\DoxyCodeLine{00398\ }
+\DoxyCodeLine{00399\ \ \ \ \ \textcolor{keywordflow}{switch}\ (in\_a)}
+\DoxyCodeLine{00400\ \ \ \ \ \{}
+\DoxyCodeLine{00401\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a98c6e2a8d60add21633346641e742f9e}{tsb\_false\_e}}:}
+\DoxyCodeLine{00402\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ strFalse;}
+\DoxyCodeLine{00403\ }
+\DoxyCodeLine{00404\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \mbox{\hyperlink{ThreeStateBool_8h_a8c1dfc1ccf00a08192611433ee7f17b4a3566e7de99bef8321ecf4bb93d14b3ce}{tsb\_true\_e}}:}
+\DoxyCodeLine{00405\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ strTrue;}
+\DoxyCodeLine{00406\ }
+\DoxyCodeLine{00407\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00408\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ strUnknown;}
+\DoxyCodeLine{00409\ \ \ \ \ \}}
+\DoxyCodeLine{00410\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{l00100}{tsb\+\_\+false\+\_\+e}}, and \mbox{\hyperlink{l00104}{tsb\+\_\+true\+\_\+e}}.
+
+\Hypertarget{ThreeStateBool_8c_a10221f7ae8289ac55956d7c9fa5756e7}\label{ThreeStateBool_8c_a10221f7ae8289ac55956d7c9fa5756e7} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_xnor\_f@{tsb\_xnor\_f}}
+\index{tsb\_xnor\_f@{tsb\_xnor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_xnor\_f()}{tsb\_xnor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+xnor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical XNOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(f) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(u) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XNOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(t) XNOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XNOR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00326\ \{}
+\DoxyCodeLine{00327\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a882ef3e77e3380178951dcab8f747d85}{TSB\_XNOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00328\ \}}
+
+\end{DoxyCode}
+\Hypertarget{ThreeStateBool_8c_ab8750411d5ba17184942993d7a24476f}\label{ThreeStateBool_8c_ab8750411d5ba17184942993d7a24476f} 
+\index{ThreeStateBool.c@{ThreeStateBool.c}!tsb\_xor\_f@{tsb\_xor\_f}}
+\index{tsb\_xor\_f@{tsb\_xor\_f}!ThreeStateBool.c@{ThreeStateBool.c}}
+\doxysubsubsection{\texorpdfstring{tsb\_xor\_f()}{tsb\_xor\_f()}}
+{\footnotesize\ttfamily tsb\+\_\+boolean\+\_\+t tsb\+\_\+xor\+\_\+f (\begin{DoxyParamCaption}\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+a,  }\item[{const tsb\+\_\+boolean\+\_\+t}]{in\+\_\+b }\end{DoxyParamCaption})}
+
+
+
+Function return logical XOR of input parameters A and B. 
+
+Complies with truth table\+:
+
+A(f) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(f)
+
+A(f) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(f) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(u) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(u) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XOR B(f) -\/\texorpdfstring{$>$}{>} RET(t)
+
+A(t) XOR B(u) -\/\texorpdfstring{$>$}{>} RET(u)
+
+A(t) XOR B(t) -\/\texorpdfstring{$>$}{>} RET(f)
+
+
+\begin{DoxyParams}{Parameters}
+{\em in\+\_\+a} & input parameter A \\
+\hline
+{\em in\+\_\+b} & input parameter B \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+tsb\+\_\+boolean\+\_\+t resulting safe-\/bool value as normalized value -\/ i.\+e. 0x55 (true), 0x\+AA (false), 0x00 (unknown) 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00321\ \{}
+\DoxyCodeLine{00322\ \ \ \ \ \mbox{\hyperlink{ThreeStateBool_8c_a407625da4c39a75c3b745e7322a3005b}{TSB\_XOR\_fm}}(in\_a,\ in\_b);}
+\DoxyCodeLine{00323\ \}}
+
+\end{DoxyCode}

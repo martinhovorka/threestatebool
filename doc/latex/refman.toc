@@ -1,0 +1,115 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}File Index}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}File List}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}File Documentation}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Three\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}State\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Bool.c File Reference}{3}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Macro Definition Documentation}{5}{subsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.1.1}TSB\_AND\_fm}{5}{subsubsection.2.1.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.1.2}TSB\_EQ\_fm}{6}{subsubsection.2.1.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.1.3}TSB\_NAND\_fm}{6}{subsubsection.2.1.1.3}%
+\contentsline {subsubsection}{\numberline {2.1.1.4}TSB\_NOR\_fm}{7}{subsubsection.2.1.1.4}%
+\contentsline {subsubsection}{\numberline {2.1.1.5}TSB\_NOT\_fm}{8}{subsubsection.2.1.1.5}%
+\contentsline {subsubsection}{\numberline {2.1.1.6}TSB\_OR\_fm}{9}{subsubsection.2.1.1.6}%
+\contentsline {subsubsection}{\numberline {2.1.1.7}TSB\_SET\_ERROR\_A\_fm}{10}{subsubsection.2.1.1.7}%
+\contentsline {subsubsection}{\numberline {2.1.1.8}TSB\_SET\_ERROR\_AB\_fm}{10}{subsubsection.2.1.1.8}%
+\contentsline {subsubsection}{\numberline {2.1.1.9}TSB\_XNOR\_fm}{11}{subsubsection.2.1.1.9}%
+\contentsline {subsubsection}{\numberline {2.1.1.10}TSB\_XOR\_fm}{12}{subsubsection.2.1.1.10}%
+\contentsline {subsection}{\numberline {2.1.2}Function Documentation}{13}{subsection.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.2.1}tsb\_and\_f()}{13}{subsubsection.2.1.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.2.2}tsb\_eq\_f()}{13}{subsubsection.2.1.2.2}%
+\contentsline {subsubsection}{\numberline {2.1.2.3}tsb\_fromChar\_f()}{14}{subsubsection.2.1.2.3}%
+\contentsline {subsubsection}{\numberline {2.1.2.4}tsb\_getVersion\_f()}{15}{subsubsection.2.1.2.4}%
+\contentsline {subsubsection}{\numberline {2.1.2.5}tsb\_getVersionStr\_f()}{15}{subsubsection.2.1.2.5}%
+\contentsline {subsubsection}{\numberline {2.1.2.6}tsb\_nand\_f()}{15}{subsubsection.2.1.2.6}%
+\contentsline {subsubsection}{\numberline {2.1.2.7}tsb\_nor\_f()}{16}{subsubsection.2.1.2.7}%
+\contentsline {subsubsection}{\numberline {2.1.2.8}tsb\_not\_f()}{17}{subsubsection.2.1.2.8}%
+\contentsline {subsubsection}{\numberline {2.1.2.9}tsb\_or\_f()}{17}{subsubsection.2.1.2.9}%
+\contentsline {subsubsection}{\numberline {2.1.2.10}tsb\_safeAnd\_f()}{18}{subsubsection.2.1.2.10}%
+\contentsline {subsubsection}{\numberline {2.1.2.11}tsb\_safeEq\_f()}{19}{subsubsection.2.1.2.11}%
+\contentsline {subsubsection}{\numberline {2.1.2.12}tsb\_safeNand\_f()}{19}{subsubsection.2.1.2.12}%
+\contentsline {subsubsection}{\numberline {2.1.2.13}tsb\_safeNor\_f()}{20}{subsubsection.2.1.2.13}%
+\contentsline {subsubsection}{\numberline {2.1.2.14}tsb\_safeNot\_f()}{21}{subsubsection.2.1.2.14}%
+\contentsline {subsubsection}{\numberline {2.1.2.15}tsb\_safeOr\_f()}{21}{subsubsection.2.1.2.15}%
+\contentsline {subsubsection}{\numberline {2.1.2.16}tsb\_safeXnor\_f()}{22}{subsubsection.2.1.2.16}%
+\contentsline {subsubsection}{\numberline {2.1.2.17}tsb\_safeXor\_f()}{23}{subsubsection.2.1.2.17}%
+\contentsline {subsubsection}{\numberline {2.1.2.18}tsb\_toChar\_f()}{23}{subsubsection.2.1.2.18}%
+\contentsline {subsubsection}{\numberline {2.1.2.19}tsb\_toStdBool\_f()}{24}{subsubsection.2.1.2.19}%
+\contentsline {subsubsection}{\numberline {2.1.2.20}tsb\_toString\_f()}{24}{subsubsection.2.1.2.20}%
+\contentsline {subsubsection}{\numberline {2.1.2.21}tsb\_xnor\_f()}{25}{subsubsection.2.1.2.21}%
+\contentsline {subsubsection}{\numberline {2.1.2.22}tsb\_xor\_f()}{26}{subsubsection.2.1.2.22}%
+\contentsline {section}{\numberline {2.2}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Three\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}State\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Bool.h File Reference}{27}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Data Structure Documentation}{30}{subsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.1.1}struct tsb\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}version\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}s}{30}{subsubsection.2.2.1.1}%
+\contentsline {subsection}{\numberline {2.2.2}Macro Definition Documentation}{31}{subsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.2.1}AND}{31}{subsubsection.2.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2.2}EQ}{31}{subsubsection.2.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.2.3}NAND}{33}{subsubsection.2.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.2.4}NOR}{33}{subsubsection.2.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.2.5}NOT}{34}{subsubsection.2.2.2.5}%
+\contentsline {subsubsection}{\numberline {2.2.2.6}OR}{34}{subsubsection.2.2.2.6}%
+\contentsline {subsubsection}{\numberline {2.2.2.7}SAND}{34}{subsubsection.2.2.2.7}%
+\contentsline {subsubsection}{\numberline {2.2.2.8}SEQ}{35}{subsubsection.2.2.2.8}%
+\contentsline {subsubsection}{\numberline {2.2.2.9}SNAND}{35}{subsubsection.2.2.2.9}%
+\contentsline {subsubsection}{\numberline {2.2.2.10}SNOR}{35}{subsubsection.2.2.2.10}%
+\contentsline {subsubsection}{\numberline {2.2.2.11}SNOT}{36}{subsubsection.2.2.2.11}%
+\contentsline {subsubsection}{\numberline {2.2.2.12}SOR}{36}{subsubsection.2.2.2.12}%
+\contentsline {subsubsection}{\numberline {2.2.2.13}SXNOR}{37}{subsubsection.2.2.2.13}%
+\contentsline {subsubsection}{\numberline {2.2.2.14}SXOR}{37}{subsubsection.2.2.2.14}%
+\contentsline {subsubsection}{\numberline {2.2.2.15}TSB\_BASETYPE\_MAX\_cm}{37}{subsubsection.2.2.2.15}%
+\contentsline {subsubsection}{\numberline {2.2.2.16}TSB\_BASETYPE\_MIN\_cm}{37}{subsubsection.2.2.2.16}%
+\contentsline {subsubsection}{\numberline {2.2.2.17}TSB\_BOTH\_OPERANDS\_KNOWN\_MASK\_cm}{38}{subsubsection.2.2.2.17}%
+\contentsline {subsubsection}{\numberline {2.2.2.18}TSB\_CHAR\_FALSE\_cm}{38}{subsubsection.2.2.2.18}%
+\contentsline {subsubsection}{\numberline {2.2.2.19}TSB\_CHAR\_TRUE\_cm}{38}{subsubsection.2.2.2.19}%
+\contentsline {subsubsection}{\numberline {2.2.2.20}TSB\_CHAR\_UNKNOWN\_cm}{38}{subsubsection.2.2.2.20}%
+\contentsline {subsubsection}{\numberline {2.2.2.21}TSB\_FALSE\_cm}{38}{subsubsection.2.2.2.21}%
+\contentsline {subsubsection}{\numberline {2.2.2.22}TSB\_IS\_FALSE\_fm}{38}{subsubsection.2.2.2.22}%
+\contentsline {subsubsection}{\numberline {2.2.2.23}TSB\_IS\_NOT\_FALSE\_fm}{39}{subsubsection.2.2.2.23}%
+\contentsline {subsubsection}{\numberline {2.2.2.24}TSB\_IS\_NOT\_TRUE\_fm}{39}{subsubsection.2.2.2.24}%
+\contentsline {subsubsection}{\numberline {2.2.2.25}TSB\_IS\_NOT\_UNKNOWN\_fm}{39}{subsubsection.2.2.2.25}%
+\contentsline {subsubsection}{\numberline {2.2.2.26}TSB\_IS\_TRUE\_fm}{40}{subsubsection.2.2.2.26}%
+\contentsline {subsubsection}{\numberline {2.2.2.27}TSB\_IS\_UNKNOWN\_fm}{40}{subsubsection.2.2.2.27}%
+\contentsline {subsubsection}{\numberline {2.2.2.28}TSB\_OPERAND\_A\_ERROR\_fm}{40}{subsubsection.2.2.2.28}%
+\contentsline {subsubsection}{\numberline {2.2.2.29}TSB\_OPERAND\_A\_UNKNOWN\_MASK\_cm}{41}{subsubsection.2.2.2.29}%
+\contentsline {subsubsection}{\numberline {2.2.2.30}TSB\_OPERAND\_B\_ERROR\_fm}{41}{subsubsection.2.2.2.30}%
+\contentsline {subsubsection}{\numberline {2.2.2.31}TSB\_OPERAND\_B\_UNKNOWN\_MASK\_cm}{41}{subsubsection.2.2.2.31}%
+\contentsline {subsubsection}{\numberline {2.2.2.32}TSB\_OPERAND\_ERROR\_fm}{41}{subsubsection.2.2.2.32}%
+\contentsline {subsubsection}{\numberline {2.2.2.33}TSB\_STDBOOL\_FALSE\_cm}{41}{subsubsection.2.2.2.33}%
+\contentsline {subsubsection}{\numberline {2.2.2.34}TSB\_STDBOOL\_TRUE\_cm}{42}{subsubsection.2.2.2.34}%
+\contentsline {subsubsection}{\numberline {2.2.2.35}TSB\_STRING\_FALSE\_cm}{42}{subsubsection.2.2.2.35}%
+\contentsline {subsubsection}{\numberline {2.2.2.36}TSB\_STRING\_TRUE\_cm}{42}{subsubsection.2.2.2.36}%
+\contentsline {subsubsection}{\numberline {2.2.2.37}TSB\_STRING\_UNKNOWN\_cm}{42}{subsubsection.2.2.2.37}%
+\contentsline {subsubsection}{\numberline {2.2.2.38}TSB\_TRUE\_cm}{42}{subsubsection.2.2.2.38}%
+\contentsline {subsubsection}{\numberline {2.2.2.39}TSB\_UNKNOWN\_cm}{42}{subsubsection.2.2.2.39}%
+\contentsline {subsubsection}{\numberline {2.2.2.40}TSB\_VERSION\_INITIALIZER\_cm}{42}{subsubsection.2.2.2.40}%
+\contentsline {subsubsection}{\numberline {2.2.2.41}TSB\_VERSION\_STRING\_cm}{42}{subsubsection.2.2.2.41}%
+\contentsline {subsubsection}{\numberline {2.2.2.42}XNOR}{42}{subsubsection.2.2.2.42}%
+\contentsline {subsubsection}{\numberline {2.2.2.43}XOR}{43}{subsubsection.2.2.2.43}%
+\contentsline {subsection}{\numberline {2.2.3}Typedef Documentation}{43}{subsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.3.1}tsb\_baseType\_t}{43}{subsubsection.2.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.2.3.2}tsb\_error\_t}{43}{subsubsection.2.2.3.2}%
+\contentsline {subsection}{\numberline {2.2.4}Enumeration Type Documentation}{43}{subsection.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.4.1}\_\_attribute\_\_}{43}{subsubsection.2.2.4.1}%
+\contentsline {subsection}{\numberline {2.2.5}Function Documentation}{44}{subsection.2.2.5}%
+\contentsline {subsubsection}{\numberline {2.2.5.1}tsb\_and\_f()}{44}{subsubsection.2.2.5.1}%
+\contentsline {subsubsection}{\numberline {2.2.5.2}tsb\_eq\_f()}{45}{subsubsection.2.2.5.2}%
+\contentsline {subsubsection}{\numberline {2.2.5.3}tsb\_fromChar\_f()}{45}{subsubsection.2.2.5.3}%
+\contentsline {subsubsection}{\numberline {2.2.5.4}tsb\_getVersion\_f()}{46}{subsubsection.2.2.5.4}%
+\contentsline {subsubsection}{\numberline {2.2.5.5}tsb\_getVersionStr\_f()}{46}{subsubsection.2.2.5.5}%
+\contentsline {subsubsection}{\numberline {2.2.5.6}tsb\_nand\_f()}{46}{subsubsection.2.2.5.6}%
+\contentsline {subsubsection}{\numberline {2.2.5.7}tsb\_nor\_f()}{47}{subsubsection.2.2.5.7}%
+\contentsline {subsubsection}{\numberline {2.2.5.8}tsb\_not\_f()}{48}{subsubsection.2.2.5.8}%
+\contentsline {subsubsection}{\numberline {2.2.5.9}tsb\_or\_f()}{48}{subsubsection.2.2.5.9}%
+\contentsline {subsubsection}{\numberline {2.2.5.10}tsb\_safeAnd\_f()}{49}{subsubsection.2.2.5.10}%
+\contentsline {subsubsection}{\numberline {2.2.5.11}tsb\_safeEq\_f()}{50}{subsubsection.2.2.5.11}%
+\contentsline {subsubsection}{\numberline {2.2.5.12}tsb\_safeNand\_f()}{50}{subsubsection.2.2.5.12}%
+\contentsline {subsubsection}{\numberline {2.2.5.13}tsb\_safeNor\_f()}{51}{subsubsection.2.2.5.13}%
+\contentsline {subsubsection}{\numberline {2.2.5.14}tsb\_safeNot\_f()}{52}{subsubsection.2.2.5.14}%
+\contentsline {subsubsection}{\numberline {2.2.5.15}tsb\_safeOr\_f()}{52}{subsubsection.2.2.5.15}%
+\contentsline {subsubsection}{\numberline {2.2.5.16}tsb\_safeXnor\_f()}{53}{subsubsection.2.2.5.16}%
+\contentsline {subsubsection}{\numberline {2.2.5.17}tsb\_safeXor\_f()}{54}{subsubsection.2.2.5.17}%
+\contentsline {subsubsection}{\numberline {2.2.5.18}tsb\_toChar\_f()}{54}{subsubsection.2.2.5.18}%
+\contentsline {subsubsection}{\numberline {2.2.5.19}tsb\_toStdBool\_f()}{55}{subsubsection.2.2.5.19}%
+\contentsline {subsubsection}{\numberline {2.2.5.20}tsb\_toString\_f()}{55}{subsubsection.2.2.5.20}%
+\contentsline {subsubsection}{\numberline {2.2.5.21}tsb\_xnor\_f()}{56}{subsubsection.2.2.5.21}%
+\contentsline {subsubsection}{\numberline {2.2.5.22}tsb\_xor\_f()}{57}{subsubsection.2.2.5.22}%
+\contentsline {chapter}{Index}{59}{section*.11}%
